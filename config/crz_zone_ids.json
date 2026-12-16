@@ -1,0 +1,14 @@
+{
+  "source": "MTA Central Business District Taxi Zones dataset (data.ny.gov dataset yfdc-w5jh), 38 taxi-zone IDs",
+  "reviewed_on": "2026-12-16",
+  "rule": "Use MTA's published 38-zone list as the exposure crosswalk. Taxi-zone units remain approximate; boundary-adjacent zones need sensitivity analysis.",
+  "zone_ids": [
+    4, 12, 13, 45, 48, 50, 68, 79, 87, 88, 90, 100, 107, 113, 114,
+    125, 137, 144, 148, 158, 161, 162, 163, 164, 170, 186, 209, 211,
+    224, 229, 230, 231, 232, 233, 234, 246, 249, 261
+  ],
+  "robustness_control_zone_ids": {
+    "near_boundary_manhattan": [140, 141, 142, 143, 236, 237, 238, 239, 262, 263],
+    "northern_manhattan": [24, 41, 42, 74, 75, 116, 127, 128, 152, 153, 166, 243, 244]
+  }
+}

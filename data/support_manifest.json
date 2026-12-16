@@ -1,0 +1,14 @@
+{
+  "weather": {
+    "path": "data\\weather_daily.csv",
+    "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2024-01-01&end_date=2025-12-31&daily=temperature_2m_mean,precipitation_sum,snowfall_sum&timezone=America%2FNew_York",
+    "sha256": "90b11d220d458287a938ed7f14b48b35d34d47c1fd64fd4f42540814a868d1ed",
+    "bytes": 18244
+  },
+  "taxi_zones": {
+    "path": "data\\taxi_zones.geojson",
+    "source_url": "https://data.cityofnewyork.us/resource/8meu-9t5y.geojson?$limit=500",
+    "sha256": "8e7c20c6abc39723aa6d69fc6ece21d446edb5c5886a11e67263fb50bd970ad1",
+    "bytes": 3886051
+  }
+}

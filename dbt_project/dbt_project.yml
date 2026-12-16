@@ -1,0 +1,6 @@
+name: zoneshift
+version: '1.0'
+profile: zoneshift
+models:
+  zoneshift:
+    +materialized: table

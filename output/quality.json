@@ -1,0 +1,5146 @@
+{
+  "counts": {
+    "raw_union": 89892322,
+    "stg_trips": 89892322,
+    "clean_trips": 84414124,
+    "mart_zone_day": 170854
+  },
+  "raw_rows": 89892322,
+  "clean_rows": 84414124,
+  "daily_quality_rows": [
+    {
+      "trip_date": "2024-01-01 00:00:00",
+      "valid_rows": 77743,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 57163,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-02 00:00:00",
+      "valid_rows": 72883,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 50709,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-03 00:00:00",
+      "valid_rows": 79729,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 56173,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-04 00:00:00",
+      "valid_rows": 99980,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70454,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-05 00:00:00",
+      "valid_rows": 100134,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70243,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-06 00:00:00",
+      "valid_rows": 94173,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 67910,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-07 00:00:00",
+      "valid_rows": 65137,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 45758,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-08 00:00:00",
+      "valid_rows": 77594,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 52609,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-09 00:00:00",
+      "valid_rows": 91558,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 64592,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-10 00:00:00",
+      "valid_rows": 92613,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65740,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-11 00:00:00",
+      "valid_rows": 102107,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74026,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-12 00:00:00",
+      "valid_rows": 100841,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72263,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-13 00:00:00",
+      "valid_rows": 101826,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78321,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-14 00:00:00",
+      "valid_rows": 91512,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69273,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-15 00:00:00",
+      "valid_rows": 74482,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 53282,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-16 00:00:00",
+      "valid_rows": 90432,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 63456,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-17 00:00:00",
+      "valid_rows": 107131,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 77735,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-18 00:00:00",
+      "valid_rows": 107306,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 77800,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-19 00:00:00",
+      "valid_rows": 93197,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65479,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-20 00:00:00",
+      "valid_rows": 105663,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79102,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-21 00:00:00",
+      "valid_rows": 81646,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 58759,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-22 00:00:00",
+      "valid_rows": 82839,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 57081,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-23 00:00:00",
+      "valid_rows": 97175,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70362,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-24 00:00:00",
+      "valid_rows": 102414,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74934,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-25 00:00:00",
+      "valid_rows": 107307,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79554,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-26 00:00:00",
+      "valid_rows": 102757,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73616,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-27 00:00:00",
+      "valid_rows": 107404,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 82736,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-28 00:00:00",
+      "valid_rows": 89784,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66343,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-29 00:00:00",
+      "valid_rows": 81997,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 56654,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-30 00:00:00",
+      "valid_rows": 98477,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 71784,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-01-31 00:00:00",
+      "valid_rows": 99552,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72643,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-01 00:00:00",
+      "valid_rows": 107023,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78685,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-02 00:00:00",
+      "valid_rows": 102633,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73122,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-03 00:00:00",
+      "valid_rows": 107719,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83029,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-04 00:00:00",
+      "valid_rows": 85244,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 64299,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-05 00:00:00",
+      "valid_rows": 85925,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 60595,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-06 00:00:00",
+      "valid_rows": 99394,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72961,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-07 00:00:00",
+      "valid_rows": 100355,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73712,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-08 00:00:00",
+      "valid_rows": 111016,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 82547,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-09 00:00:00",
+      "valid_rows": 107442,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78788,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-10 00:00:00",
+      "valid_rows": 108465,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84538,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-11 00:00:00",
+      "valid_rows": 93514,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 68271,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-12 00:00:00",
+      "valid_rows": 89417,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 63194,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-13 00:00:00",
+      "valid_rows": 67057,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 48571,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-14 00:00:00",
+      "valid_rows": 118623,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85820,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-15 00:00:00",
+      "valid_rows": 119545,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88984,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-16 00:00:00",
+      "valid_rows": 102757,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74301,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-17 00:00:00",
+      "valid_rows": 102403,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80595,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-18 00:00:00",
+      "valid_rows": 90481,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70279,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-19 00:00:00",
+      "valid_rows": 73382,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 52839,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-20 00:00:00",
+      "valid_rows": 94313,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 68736,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-21 00:00:00",
+      "valid_rows": 100741,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74409,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-22 00:00:00",
+      "valid_rows": 112302,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83348,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-23 00:00:00",
+      "valid_rows": 99413,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72083,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-24 00:00:00",
+      "valid_rows": 114334,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88779,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-25 00:00:00",
+      "valid_rows": 92370,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 68370,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-26 00:00:00",
+      "valid_rows": 83672,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 56857,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-27 00:00:00",
+      "valid_rows": 115258,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83688,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-28 00:00:00",
+      "valid_rows": 109501,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79570,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-02-29 00:00:00",
+      "valid_rows": 126184,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92524,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-01 00:00:00",
+      "valid_rows": 113991,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 81016,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-02 00:00:00",
+      "valid_rows": 118684,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 90214,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-03 00:00:00",
+      "valid_rows": 93811,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69573,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-04 00:00:00",
+      "valid_rows": 91355,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 64191,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-05 00:00:00",
+      "valid_rows": 109499,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80024,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-06 00:00:00",
+      "valid_rows": 129176,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94498,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-07 00:00:00",
+      "valid_rows": 118745,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 86967,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-08 00:00:00",
+      "valid_rows": 115829,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 82847,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-09 00:00:00",
+      "valid_rows": 136122,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 104289,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-10 00:00:00",
+      "valid_rows": 100776,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73232,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-11 00:00:00",
+      "valid_rows": 95069,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66550,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-12 00:00:00",
+      "valid_rows": 108960,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79701,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-13 00:00:00",
+      "valid_rows": 116276,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 86716,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-14 00:00:00",
+      "valid_rows": 133102,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 100231,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-15 00:00:00",
+      "valid_rows": 124614,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92977,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-16 00:00:00",
+      "valid_rows": 126853,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 99802,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-17 00:00:00",
+      "valid_rows": 99530,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74484,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-18 00:00:00",
+      "valid_rows": 91904,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66638,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-19 00:00:00",
+      "valid_rows": 108344,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80988,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-20 00:00:00",
+      "valid_rows": 115415,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87543,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-21 00:00:00",
+      "valid_rows": 126619,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96763,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-22 00:00:00",
+      "valid_rows": 112867,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84449,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-23 00:00:00",
+      "valid_rows": 117821,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92377,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-24 00:00:00",
+      "valid_rows": 98100,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73034,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-25 00:00:00",
+      "valid_rows": 90100,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 64631,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-26 00:00:00",
+      "valid_rows": 109169,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 82296,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-27 00:00:00",
+      "valid_rows": 117511,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 90137,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-28 00:00:00",
+      "valid_rows": 128422,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 95599,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-29 00:00:00",
+      "valid_rows": 115633,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 86702,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-30 00:00:00",
+      "valid_rows": 108692,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85385,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-03-31 00:00:00",
+      "valid_rows": 94774,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70738,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-01 00:00:00",
+      "valid_rows": 90585,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 64354,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-02 00:00:00",
+      "valid_rows": 127455,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92180,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-03 00:00:00",
+      "valid_rows": 135330,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 98935,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-04 00:00:00",
+      "valid_rows": 133095,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 99567,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-05 00:00:00",
+      "valid_rows": 130005,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 95085,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-06 00:00:00",
+      "valid_rows": 127170,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 98391,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-07 00:00:00",
+      "valid_rows": 101686,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 75871,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-08 00:00:00",
+      "valid_rows": 93924,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66459,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-09 00:00:00",
+      "valid_rows": 116847,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85091,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-10 00:00:00",
+      "valid_rows": 118047,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87324,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-11 00:00:00",
+      "valid_rows": 138122,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 103556,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-12 00:00:00",
+      "valid_rows": 119858,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87278,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-13 00:00:00",
+      "valid_rows": 125805,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96356,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-14 00:00:00",
+      "valid_rows": 107483,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80608,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-15 00:00:00",
+      "valid_rows": 97548,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 68880,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-16 00:00:00",
+      "valid_rows": 107716,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79019,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-17 00:00:00",
+      "valid_rows": 122929,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 91172,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-18 00:00:00",
+      "valid_rows": 130307,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96404,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-19 00:00:00",
+      "valid_rows": 115614,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83563,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-20 00:00:00",
+      "valid_rows": 128595,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 98353,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-21 00:00:00",
+      "valid_rows": 101934,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 75102,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-22 00:00:00",
+      "valid_rows": 87229,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 59918,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-23 00:00:00",
+      "valid_rows": 96916,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70184,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-24 00:00:00",
+      "valid_rows": 105244,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 77531,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-25 00:00:00",
+      "valid_rows": 119239,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88559,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-26 00:00:00",
+      "valid_rows": 109353,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79015,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-27 00:00:00",
+      "valid_rows": 113995,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87020,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-28 00:00:00",
+      "valid_rows": 95650,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69959,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-29 00:00:00",
+      "valid_rows": 93859,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65674,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-04-30 00:00:00",
+      "valid_rows": 108521,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78883,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-01 00:00:00",
+      "valid_rows": 118113,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 86619,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-02 00:00:00",
+      "valid_rows": 128963,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96041,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-03 00:00:00",
+      "valid_rows": 123973,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 90690,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-04 00:00:00",
+      "valid_rows": 129450,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 100342,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-05 00:00:00",
+      "valid_rows": 115699,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 86165,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-06 00:00:00",
+      "valid_rows": 99642,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70074,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-07 00:00:00",
+      "valid_rows": 115701,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84064,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-08 00:00:00",
+      "valid_rows": 123830,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 91398,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-09 00:00:00",
+      "valid_rows": 132464,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 97995,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-10 00:00:00",
+      "valid_rows": 133956,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96018,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-11 00:00:00",
+      "valid_rows": 126650,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96426,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-12 00:00:00",
+      "valid_rows": 108525,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79487,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-13 00:00:00",
+      "valid_rows": 107825,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 76340,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-14 00:00:00",
+      "valid_rows": 128196,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93451,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-15 00:00:00",
+      "valid_rows": 134572,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 99302,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-16 00:00:00",
+      "valid_rows": 139508,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 103337,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-17 00:00:00",
+      "valid_rows": 128976,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93873,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-18 00:00:00",
+      "valid_rows": 133540,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 101087,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-19 00:00:00",
+      "valid_rows": 110484,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 81628,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-20 00:00:00",
+      "valid_rows": 102971,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72298,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-21 00:00:00",
+      "valid_rows": 117887,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85727,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-22 00:00:00",
+      "valid_rows": 126717,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92447,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-23 00:00:00",
+      "valid_rows": 118756,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85998,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-24 00:00:00",
+      "valid_rows": 105744,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 75411,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-25 00:00:00",
+      "valid_rows": 86582,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66745,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-26 00:00:00",
+      "valid_rows": 82221,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 61515,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-27 00:00:00",
+      "valid_rows": 69625,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 50699,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-28 00:00:00",
+      "valid_rows": 101273,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70389,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-29 00:00:00",
+      "valid_rows": 117487,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83519,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-30 00:00:00",
+      "valid_rows": 119881,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85896,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-05-31 00:00:00",
+      "valid_rows": 113233,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80705,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-01 00:00:00",
+      "valid_rows": 126057,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94949,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-02 00:00:00",
+      "valid_rows": 102953,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74333,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-03 00:00:00",
+      "valid_rows": 105987,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74560,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-04 00:00:00",
+      "valid_rows": 120880,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88364,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-05 00:00:00",
+      "valid_rows": 129970,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 95985,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-06 00:00:00",
+      "valid_rows": 137510,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 101666,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-07 00:00:00",
+      "valid_rows": 127502,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92322,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-08 00:00:00",
+      "valid_rows": 127520,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96865,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-09 00:00:00",
+      "valid_rows": 102619,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74850,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-10 00:00:00",
+      "valid_rows": 102140,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72926,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-11 00:00:00",
+      "valid_rows": 115882,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85170,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-12 00:00:00",
+      "valid_rows": 118805,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88753,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-13 00:00:00",
+      "valid_rows": 124176,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93572,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-14 00:00:00",
+      "valid_rows": 119318,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88354,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-15 00:00:00",
+      "valid_rows": 110943,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85559,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-16 00:00:00",
+      "valid_rows": 101006,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74916,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-17 00:00:00",
+      "valid_rows": 96920,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70005,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-18 00:00:00",
+      "valid_rows": 118193,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88125,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-19 00:00:00",
+      "valid_rows": 99691,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73595,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-20 00:00:00",
+      "valid_rows": 120493,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 90893,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-21 00:00:00",
+      "valid_rows": 114950,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85437,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-22 00:00:00",
+      "valid_rows": 113486,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 89890,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-23 00:00:00",
+      "valid_rows": 98426,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 75939,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-24 00:00:00",
+      "valid_rows": 105856,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 77974,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-25 00:00:00",
+      "valid_rows": 122489,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92744,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-26 00:00:00",
+      "valid_rows": 128510,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 97612,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-27 00:00:00",
+      "valid_rows": 123181,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93119,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-28 00:00:00",
+      "valid_rows": 108142,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80995,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-29 00:00:00",
+      "valid_rows": 105642,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83827,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-06-30 00:00:00",
+      "valid_rows": 87724,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66661,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-01 00:00:00",
+      "valid_rows": 82258,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 58523,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-02 00:00:00",
+      "valid_rows": 84670,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 61401,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-03 00:00:00",
+      "valid_rows": 77264,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 56183,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-04 00:00:00",
+      "valid_rows": 58988,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 43642,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-05 00:00:00",
+      "valid_rows": 71002,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 52883,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-06 00:00:00",
+      "valid_rows": 71918,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 54575,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-07 00:00:00",
+      "valid_rows": 72259,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 53321,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-08 00:00:00",
+      "valid_rows": 87688,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 63185,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-09 00:00:00",
+      "valid_rows": 106829,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80192,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-10 00:00:00",
+      "valid_rows": 114824,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88038,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-11 00:00:00",
+      "valid_rows": 113751,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 86527,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-12 00:00:00",
+      "valid_rows": 97721,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73165,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-13 00:00:00",
+      "valid_rows": 96805,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 75626,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-14 00:00:00",
+      "valid_rows": 92167,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69544,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-15 00:00:00",
+      "valid_rows": 98345,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 71505,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-16 00:00:00",
+      "valid_rows": 123406,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 95058,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-17 00:00:00",
+      "valid_rows": 123799,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94529,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-18 00:00:00",
+      "valid_rows": 116058,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88529,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-19 00:00:00",
+      "valid_rows": 101440,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 76211,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-20 00:00:00",
+      "valid_rows": 101456,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79698,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-21 00:00:00",
+      "valid_rows": 88653,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 67227,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-22 00:00:00",
+      "valid_rows": 90443,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66187,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-23 00:00:00",
+      "valid_rows": 105559,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79334,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-24 00:00:00",
+      "valid_rows": 110350,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84649,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-25 00:00:00",
+      "valid_rows": 109942,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84670,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-26 00:00:00",
+      "valid_rows": 95249,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 71900,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-27 00:00:00",
+      "valid_rows": 93051,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73312,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-28 00:00:00",
+      "valid_rows": 85162,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65188,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-29 00:00:00",
+      "valid_rows": 84498,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 61598,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-30 00:00:00",
+      "valid_rows": 99105,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74767,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-07-31 00:00:00",
+      "valid_rows": 106069,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80585,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-01 00:00:00",
+      "valid_rows": 113437,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87036,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-02 00:00:00",
+      "valid_rows": 104217,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78129,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-03 00:00:00",
+      "valid_rows": 108930,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85572,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-04 00:00:00",
+      "valid_rows": 83064,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 62902,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-05 00:00:00",
+      "valid_rows": 90651,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66921,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-06 00:00:00",
+      "valid_rows": 115247,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87586,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-07 00:00:00",
+      "valid_rows": 106397,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80103,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-08 00:00:00",
+      "valid_rows": 106003,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80411,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-09 00:00:00",
+      "valid_rows": 88741,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65701,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-10 00:00:00",
+      "valid_rows": 92313,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 71688,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-11 00:00:00",
+      "valid_rows": 78012,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 58347,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-12 00:00:00",
+      "valid_rows": 77486,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 55475,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-13 00:00:00",
+      "valid_rows": 88714,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66242,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-14 00:00:00",
+      "valid_rows": 96171,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72151,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-15 00:00:00",
+      "valid_rows": 97897,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73753,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-16 00:00:00",
+      "valid_rows": 90972,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 67899,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-17 00:00:00",
+      "valid_rows": 89889,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69199,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-18 00:00:00",
+      "valid_rows": 80113,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 59963,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-19 00:00:00",
+      "valid_rows": 81091,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 56421,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-20 00:00:00",
+      "valid_rows": 89826,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65566,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-21 00:00:00",
+      "valid_rows": 90908,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 67442,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-22 00:00:00",
+      "valid_rows": 92479,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69392,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-23 00:00:00",
+      "valid_rows": 87965,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65303,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-24 00:00:00",
+      "valid_rows": 86825,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 67110,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-25 00:00:00",
+      "valid_rows": 80418,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 60396,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-26 00:00:00",
+      "valid_rows": 82450,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 58775,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-27 00:00:00",
+      "valid_rows": 91008,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66243,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-28 00:00:00",
+      "valid_rows": 100719,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74555,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-29 00:00:00",
+      "valid_rows": 96794,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 71581,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-30 00:00:00",
+      "valid_rows": 90093,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66130,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-08-31 00:00:00",
+      "valid_rows": 85827,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 65824,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-01 00:00:00",
+      "valid_rows": 85498,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 63222,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-02 00:00:00",
+      "valid_rows": 76742,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 54659,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-03 00:00:00",
+      "valid_rows": 99271,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69672,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-04 00:00:00",
+      "valid_rows": 114597,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83915,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-05 00:00:00",
+      "valid_rows": 125936,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 95045,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-06 00:00:00",
+      "valid_rows": 124233,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92781,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-07 00:00:00",
+      "valid_rows": 120134,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92574,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-08 00:00:00",
+      "valid_rows": 108188,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 81146,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-09 00:00:00",
+      "valid_rows": 104313,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74817,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-10 00:00:00",
+      "valid_rows": 117729,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85466,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-11 00:00:00",
+      "valid_rows": 116418,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85669,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-12 00:00:00",
+      "valid_rows": 133946,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 99782,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-13 00:00:00",
+      "valid_rows": 124730,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92152,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-14 00:00:00",
+      "valid_rows": 128614,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 99451,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-15 00:00:00",
+      "valid_rows": 109090,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80097,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-16 00:00:00",
+      "valid_rows": 103294,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73634,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-17 00:00:00",
+      "valid_rows": 123792,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 91535,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-18 00:00:00",
+      "valid_rows": 130504,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 97324,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-19 00:00:00",
+      "valid_rows": 137841,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 102534,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-20 00:00:00",
+      "valid_rows": 130337,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 95349,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-21 00:00:00",
+      "valid_rows": 132396,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 102916,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-22 00:00:00",
+      "valid_rows": 111931,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84099,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-23 00:00:00",
+      "valid_rows": 107585,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74783,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-24 00:00:00",
+      "valid_rows": 112294,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78815,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-25 00:00:00",
+      "valid_rows": 120003,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 86883,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-26 00:00:00",
+      "valid_rows": 128302,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93281,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-27 00:00:00",
+      "valid_rows": 119938,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87375,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-28 00:00:00",
+      "valid_rows": 137413,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 103523,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-29 00:00:00",
+      "valid_rows": 114759,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83838,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-09-30 00:00:00",
+      "valid_rows": 100923,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69739,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-01 00:00:00",
+      "valid_rows": 115241,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83258,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-02 00:00:00",
+      "valid_rows": 110081,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78263,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-03 00:00:00",
+      "valid_rows": 103419,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 75199,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-04 00:00:00",
+      "valid_rows": 106580,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78497,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-05 00:00:00",
+      "valid_rows": 119153,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 91450,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-06 00:00:00",
+      "valid_rows": 98759,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72499,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-07 00:00:00",
+      "valid_rows": 97897,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 68135,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-08 00:00:00",
+      "valid_rows": 117474,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 85067,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-09 00:00:00",
+      "valid_rows": 125772,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93021,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-10 00:00:00",
+      "valid_rows": 138633,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 103272,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-11 00:00:00",
+      "valid_rows": 124080,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 89228,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-12 00:00:00",
+      "valid_rows": 125190,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94971,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-13 00:00:00",
+      "valid_rows": 105316,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 79369,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-14 00:00:00",
+      "valid_rows": 97351,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69761,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-15 00:00:00",
+      "valid_rows": 124162,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 90035,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-16 00:00:00",
+      "valid_rows": 130363,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96545,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-17 00:00:00",
+      "valid_rows": 131732,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 98557,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-18 00:00:00",
+      "valid_rows": 128231,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94551,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-19 00:00:00",
+      "valid_rows": 130590,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 101577,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-20 00:00:00",
+      "valid_rows": 112183,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83959,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-21 00:00:00",
+      "valid_rows": 103600,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 73124,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-22 00:00:00",
+      "valid_rows": 117091,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84675,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-23 00:00:00",
+      "valid_rows": 124064,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 91256,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-24 00:00:00",
+      "valid_rows": 132971,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 98581,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-25 00:00:00",
+      "valid_rows": 131181,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96458,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-26 00:00:00",
+      "valid_rows": 143144,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 109647,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-27 00:00:00",
+      "valid_rows": 114825,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 84616,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-28 00:00:00",
+      "valid_rows": 106608,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74810,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-29 00:00:00",
+      "valid_rows": 122766,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88084,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-30 00:00:00",
+      "valid_rows": 128355,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93602,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-10-31 00:00:00",
+      "valid_rows": 124910,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87160,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-01 00:00:00",
+      "valid_rows": 133009,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 98792,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-02 00:00:00",
+      "valid_rows": 133092,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 101199,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-03 00:00:00",
+      "valid_rows": 116581,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88193,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-04 00:00:00",
+      "valid_rows": 97955,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 69360,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-05 00:00:00",
+      "valid_rows": 94221,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66378,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-06 00:00:00",
+      "valid_rows": 111777,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 81528,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-07 00:00:00",
+      "valid_rows": 125887,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 93504,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-08 00:00:00",
+      "valid_rows": 125242,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 91447,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-09 00:00:00",
+      "valid_rows": 130749,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 99557,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-10 00:00:00",
+      "valid_rows": 109251,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 80624,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-11 00:00:00",
+      "valid_rows": 96084,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66696,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-12 00:00:00",
+      "valid_rows": 123094,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88889,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-13 00:00:00",
+      "valid_rows": 129102,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94780,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-14 00:00:00",
+      "valid_rows": 137176,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 101536,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-15 00:00:00",
+      "valid_rows": 134725,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 97856,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-16 00:00:00",
+      "valid_rows": 144717,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 110344,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-17 00:00:00",
+      "valid_rows": 118398,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 87044,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-18 00:00:00",
+      "valid_rows": 109450,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 76681,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-19 00:00:00",
+      "valid_rows": 121399,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88165,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-20 00:00:00",
+      "valid_rows": 128995,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94501,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-21 00:00:00",
+      "valid_rows": 148707,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 107877,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-22 00:00:00",
+      "valid_rows": 145198,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 103835,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-23 00:00:00",
+      "valid_rows": 129814,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 98449,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-24 00:00:00",
+      "valid_rows": 103941,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 76253,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-25 00:00:00",
+      "valid_rows": 100432,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 70069,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-26 00:00:00",
+      "valid_rows": 110600,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 76907,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-27 00:00:00",
+      "valid_rows": 103822,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 72449,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-28 00:00:00",
+      "valid_rows": 74020,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 49834,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-29 00:00:00",
+      "valid_rows": 82819,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 61864,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-11-30 00:00:00",
+      "valid_rows": 98006,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74216,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-01 00:00:00",
+      "valid_rows": 91374,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 66675,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-02 00:00:00",
+      "valid_rows": 108079,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 75321,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-03 00:00:00",
+      "valid_rows": 125056,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 90092,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-04 00:00:00",
+      "valid_rows": 129486,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 92975,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-05 00:00:00",
+      "valid_rows": 143760,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 105979,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-06 00:00:00",
+      "valid_rows": 142336,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 103655,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-07 00:00:00",
+      "valid_rows": 140596,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 106446,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-08 00:00:00",
+      "valid_rows": 113896,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 83769,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-09 00:00:00",
+      "valid_rows": 114437,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 81417,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-10 00:00:00",
+      "valid_rows": 133858,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96816,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-11 00:00:00",
+      "valid_rows": 138966,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 101800,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-12 00:00:00",
+      "valid_rows": 151795,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 109165,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-13 00:00:00",
+      "valid_rows": 154436,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 112444,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-14 00:00:00",
+      "valid_rows": 153681,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 114948,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-15 00:00:00",
+      "valid_rows": 120905,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 88984,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-16 00:00:00",
+      "valid_rows": 111510,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 78089,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-17 00:00:00",
+      "valid_rows": 126981,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 91937,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-18 00:00:00",
+      "valid_rows": 136226,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 97536,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-19 00:00:00",
+      "valid_rows": 139546,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 100608,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-20 00:00:00",
+      "valid_rows": 134192,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 96002,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-21 00:00:00",
+      "valid_rows": 126164,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 94097,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-22 00:00:00",
+      "valid_rows": 100436,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 74409,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-23 00:00:00",
+      "valid_rows": 90930,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 63275,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-24 00:00:00",
+      "valid_rows": 77267,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 52089,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-25 00:00:00",
+      "valid_rows": 51962,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 35998,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-26 00:00:00",
+      "valid_rows": 71171,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 52369,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-27 00:00:00",
+      "valid_rows": 81041,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 59482,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-28 00:00:00",
+      "valid_rows": 84003,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 63979,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-29 00:00:00",
+      "valid_rows": 75566,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 56498,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-30 00:00:00",
+      "valid_rows": 77499,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 55642,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2024-12-31 00:00:00",
+      "valid_rows": 82530,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 55931,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2025-01-01 00:00:00",
+      "valid_rows": 80653,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 59895,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2025-01-02 00:00:00",
+      "valid_rows": 80555,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 57776,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2025-01-03 00:00:00",
+      "valid_rows": 86995,
+      "fee_positive_rows": 0,
+      "trips_touching_crz": 62115,
+      "touching_crz_fee_positive": 0
+    },
+    {
+      "trip_date": "2025-01-04 00:00:00",
+      "valid_rows": 93311,
+      "fee_positive_rows": 387,
+      "trips_touching_crz": 68988,
+      "touching_crz_fee_positive": 384
+    },
+    {
+      "trip_date": "2025-01-05 00:00:00",
+      "valid_rows": 75616,
+      "fee_positive_rows": 50463,
+      "trips_touching_crz": 53750,
+      "touching_crz_fee_positive": 48343
+    },
+    {
+      "trip_date": "2025-01-06 00:00:00",
+      "valid_rows": 76841,
+      "fee_positive_rows": 50931,
+      "trips_touching_crz": 51387,
+      "touching_crz_fee_positive": 48624
+    },
+    {
+      "trip_date": "2025-01-07 00:00:00",
+      "valid_rows": 96210,
+      "fee_positive_rows": 67670,
+      "trips_touching_crz": 66199,
+      "touching_crz_fee_positive": 64755
+    },
+    {
+      "trip_date": "2025-01-08 00:00:00",
+      "valid_rows": 108235,
+      "fee_positive_rows": 78452,
+      "trips_touching_crz": 76617,
+      "touching_crz_fee_positive": 75357
+    },
+    {
+      "trip_date": "2025-01-09 00:00:00",
+      "valid_rows": 113122,
+      "fee_positive_rows": 82324,
+      "trips_touching_crz": 80279,
+      "touching_crz_fee_positive": 79121
+    },
+    {
+      "trip_date": "2025-01-10 00:00:00",
+      "valid_rows": 106007,
+      "fee_positive_rows": 76412,
+      "trips_touching_crz": 74388,
+      "touching_crz_fee_positive": 73370
+    },
+    {
+      "trip_date": "2025-01-11 00:00:00",
+      "valid_rows": 115573,
+      "fee_positive_rows": 89602,
+      "trips_touching_crz": 87409,
+      "touching_crz_fee_positive": 86672
+    },
+    {
+      "trip_date": "2025-01-12 00:00:00",
+      "valid_rows": 96595,
+      "fee_positive_rows": 73294,
+      "trips_touching_crz": 71505,
+      "touching_crz_fee_positive": 70869
+    },
+    {
+      "trip_date": "2025-01-13 00:00:00",
+      "valid_rows": 95296,
+      "fee_positive_rows": 68866,
+      "trips_touching_crz": 67415,
+      "touching_crz_fee_positive": 66308
+    },
+    {
+      "trip_date": "2025-01-14 00:00:00",
+      "valid_rows": 115466,
+      "fee_positive_rows": 86188,
+      "trips_touching_crz": 84460,
+      "touching_crz_fee_positive": 83193
+    },
+    {
+      "trip_date": "2025-01-15 00:00:00",
+      "valid_rows": 119246,
+      "fee_positive_rows": 88757,
+      "trips_touching_crz": 87061,
+      "touching_crz_fee_positive": 85753
+    },
+    {
+      "trip_date": "2025-01-16 00:00:00",
+      "valid_rows": 132399,
+      "fee_positive_rows": 99661,
+      "trips_touching_crz": 97615,
+      "touching_crz_fee_positive": 96193
+    },
+    {
+      "trip_date": "2025-01-17 00:00:00",
+      "valid_rows": 113919,
+      "fee_positive_rows": 83323,
+      "trips_touching_crz": 81549,
+      "touching_crz_fee_positive": 80426
+    },
+    {
+      "trip_date": "2025-01-18 00:00:00",
+      "valid_rows": 112588,
+      "fee_positive_rows": 87116,
+      "trips_touching_crz": 85251,
+      "touching_crz_fee_positive": 84481
+    },
+    {
+      "trip_date": "2025-01-19 00:00:00",
+      "valid_rows": 109123,
+      "fee_positive_rows": 82975,
+      "trips_touching_crz": 81360,
+      "touching_crz_fee_positive": 80728
+    },
+    {
+      "trip_date": "2025-01-20 00:00:00",
+      "valid_rows": 83787,
+      "fee_positive_rows": 56965,
+      "trips_touching_crz": 55361,
+      "touching_crz_fee_positive": 54761
+    },
+    {
+      "trip_date": "2025-01-21 00:00:00",
+      "valid_rows": 111117,
+      "fee_positive_rows": 79851,
+      "trips_touching_crz": 78037,
+      "touching_crz_fee_positive": 76829
+    },
+    {
+      "trip_date": "2025-01-22 00:00:00",
+      "valid_rows": 119687,
+      "fee_positive_rows": 88862,
+      "trips_touching_crz": 87134,
+      "touching_crz_fee_positive": 85837
+    },
+    {
+      "trip_date": "2025-01-23 00:00:00",
+      "valid_rows": 129671,
+      "fee_positive_rows": 97009,
+      "trips_touching_crz": 95139,
+      "touching_crz_fee_positive": 93727
+    },
+    {
+      "trip_date": "2025-01-24 00:00:00",
+      "valid_rows": 122072,
+      "fee_positive_rows": 89112,
+      "trips_touching_crz": 87337,
+      "touching_crz_fee_positive": 86058
+    },
+    {
+      "trip_date": "2025-01-25 00:00:00",
+      "valid_rows": 128811,
+      "fee_positive_rows": 101347,
+      "trips_touching_crz": 98966,
+      "touching_crz_fee_positive": 98091
+    },
+    {
+      "trip_date": "2025-01-26 00:00:00",
+      "valid_rows": 96191,
+      "fee_positive_rows": 72550,
+      "trips_touching_crz": 71110,
+      "touching_crz_fee_positive": 70406
+    },
+    {
+      "trip_date": "2025-01-27 00:00:00",
+      "valid_rows": 88714,
+      "fee_positive_rows": 62296,
+      "trips_touching_crz": 60890,
+      "touching_crz_fee_positive": 59750
+    },
+    {
+      "trip_date": "2025-01-28 00:00:00",
+      "valid_rows": 108369,
+      "fee_positive_rows": 79391,
+      "trips_touching_crz": 77736,
+      "touching_crz_fee_positive": 76586
+    },
+    {
+      "trip_date": "2025-01-29 00:00:00",
+      "valid_rows": 114351,
+      "fee_positive_rows": 85062,
+      "trips_touching_crz": 83443,
+      "touching_crz_fee_positive": 82104
+    },
+    {
+      "trip_date": "2025-01-30 00:00:00",
+      "valid_rows": 125879,
+      "fee_positive_rows": 94395,
+      "trips_touching_crz": 92533,
+      "touching_crz_fee_positive": 91266
+    },
+    {
+      "trip_date": "2025-01-31 00:00:00",
+      "valid_rows": 124988,
+      "fee_positive_rows": 91384,
+      "trips_touching_crz": 89404,
+      "touching_crz_fee_positive": 88238
+    },
+    {
+      "trip_date": "2025-02-01 00:00:00",
+      "valid_rows": 139182,
+      "fee_positive_rows": 109261,
+      "trips_touching_crz": 107158,
+      "touching_crz_fee_positive": 106223
+    },
+    {
+      "trip_date": "2025-02-02 00:00:00",
+      "valid_rows": 115803,
+      "fee_positive_rows": 86569,
+      "trips_touching_crz": 84749,
+      "touching_crz_fee_positive": 84010
+    },
+    {
+      "trip_date": "2025-02-03 00:00:00",
+      "valid_rows": 93168,
+      "fee_positive_rows": 65565,
+      "trips_touching_crz": 64252,
+      "touching_crz_fee_positive": 62962
+    },
+    {
+      "trip_date": "2025-02-04 00:00:00",
+      "valid_rows": 113343,
+      "fee_positive_rows": 83776,
+      "trips_touching_crz": 82095,
+      "touching_crz_fee_positive": 80866
+    },
+    {
+      "trip_date": "2025-02-05 00:00:00",
+      "valid_rows": 121079,
+      "fee_positive_rows": 91076,
+      "trips_touching_crz": 89307,
+      "touching_crz_fee_positive": 88019
+    },
+    {
+      "trip_date": "2025-02-06 00:00:00",
+      "valid_rows": 118815,
+      "fee_positive_rows": 89102,
+      "trips_touching_crz": 87190,
+      "touching_crz_fee_positive": 86086
+    },
+    {
+      "trip_date": "2025-02-07 00:00:00",
+      "valid_rows": 129539,
+      "fee_positive_rows": 96392,
+      "trips_touching_crz": 94288,
+      "touching_crz_fee_positive": 93065
+    },
+    {
+      "trip_date": "2025-02-08 00:00:00",
+      "valid_rows": 135770,
+      "fee_positive_rows": 105538,
+      "trips_touching_crz": 103588,
+      "touching_crz_fee_positive": 102647
+    },
+    {
+      "trip_date": "2025-02-09 00:00:00",
+      "valid_rows": 113729,
+      "fee_positive_rows": 81372,
+      "trips_touching_crz": 79574,
+      "touching_crz_fee_positive": 78861
+    },
+    {
+      "trip_date": "2025-02-10 00:00:00",
+      "valid_rows": 102230,
+      "fee_positive_rows": 71798,
+      "trips_touching_crz": 70189,
+      "touching_crz_fee_positive": 68905
+    },
+    {
+      "trip_date": "2025-02-11 00:00:00",
+      "valid_rows": 117964,
+      "fee_positive_rows": 87003,
+      "trips_touching_crz": 85396,
+      "touching_crz_fee_positive": 84135
+    },
+    {
+      "trip_date": "2025-02-12 00:00:00",
+      "valid_rows": 120997,
+      "fee_positive_rows": 90123,
+      "trips_touching_crz": 88289,
+      "touching_crz_fee_positive": 87046
+    },
+    {
+      "trip_date": "2025-02-13 00:00:00",
+      "valid_rows": 133717,
+      "fee_positive_rows": 100221,
+      "trips_touching_crz": 98254,
+      "touching_crz_fee_positive": 96980
+    },
+    {
+      "trip_date": "2025-02-14 00:00:00",
+      "valid_rows": 147258,
+      "fee_positive_rows": 107998,
+      "trips_touching_crz": 105603,
+      "touching_crz_fee_positive": 104320
+    },
+    {
+      "trip_date": "2025-02-15 00:00:00",
+      "valid_rows": 137172,
+      "fee_positive_rows": 107699,
+      "trips_touching_crz": 105766,
+      "touching_crz_fee_positive": 104884
+    },
+    {
+      "trip_date": "2025-02-16 00:00:00",
+      "valid_rows": 104567,
+      "fee_positive_rows": 79688,
+      "trips_touching_crz": 78080,
+      "touching_crz_fee_positive": 77485
+    },
+    {
+      "trip_date": "2025-02-17 00:00:00",
+      "valid_rows": 88246,
+      "fee_positive_rows": 63254,
+      "trips_touching_crz": 61509,
+      "touching_crz_fee_positive": 60891
+    },
+    {
+      "trip_date": "2025-02-18 00:00:00",
+      "valid_rows": 110220,
+      "fee_positive_rows": 80152,
+      "trips_touching_crz": 78608,
+      "touching_crz_fee_positive": 77317
+    },
+    {
+      "trip_date": "2025-02-19 00:00:00",
+      "valid_rows": 116300,
+      "fee_positive_rows": 85853,
+      "trips_touching_crz": 84361,
+      "touching_crz_fee_positive": 83041
+    },
+    {
+      "trip_date": "2025-02-20 00:00:00",
+      "valid_rows": 133152,
+      "fee_positive_rows": 99732,
+      "trips_touching_crz": 97890,
+      "touching_crz_fee_positive": 96546
+    },
+    {
+      "trip_date": "2025-02-21 00:00:00",
+      "valid_rows": 125403,
+      "fee_positive_rows": 91066,
+      "trips_touching_crz": 89195,
+      "touching_crz_fee_positive": 88024
+    },
+    {
+      "trip_date": "2025-02-22 00:00:00",
+      "valid_rows": 131076,
+      "fee_positive_rows": 101216,
+      "trips_touching_crz": 99318,
+      "touching_crz_fee_positive": 98447
+    },
+    {
+      "trip_date": "2025-02-23 00:00:00",
+      "valid_rows": 101375,
+      "fee_positive_rows": 74104,
+      "trips_touching_crz": 72495,
+      "touching_crz_fee_positive": 71789
+    },
+    {
+      "trip_date": "2025-02-24 00:00:00",
+      "valid_rows": 91662,
+      "fee_positive_rows": 62455,
+      "trips_touching_crz": 61167,
+      "touching_crz_fee_positive": 59908
+    },
+    {
+      "trip_date": "2025-02-25 00:00:00",
+      "valid_rows": 109346,
+      "fee_positive_rows": 78254,
+      "trips_touching_crz": 76838,
+      "touching_crz_fee_positive": 75497
+    },
+    {
+      "trip_date": "2025-02-26 00:00:00",
+      "valid_rows": 121434,
+      "fee_positive_rows": 89283,
+      "trips_touching_crz": 87486,
+      "touching_crz_fee_positive": 86173
+    },
+    {
+      "trip_date": "2025-02-27 00:00:00",
+      "valid_rows": 135218,
+      "fee_positive_rows": 100613,
+      "trips_touching_crz": 98683,
+      "touching_crz_fee_positive": 97340
+    },
+    {
+      "trip_date": "2025-02-28 00:00:00",
+      "valid_rows": 139131,
+      "fee_positive_rows": 101330,
+      "trips_touching_crz": 99150,
+      "touching_crz_fee_positive": 97913
+    },
+    {
+      "trip_date": "2025-03-01 00:00:00",
+      "valid_rows": 152560,
+      "fee_positive_rows": 117683,
+      "trips_touching_crz": 115300,
+      "touching_crz_fee_positive": 114321
+    },
+    {
+      "trip_date": "2025-03-02 00:00:00",
+      "valid_rows": 119490,
+      "fee_positive_rows": 86457,
+      "trips_touching_crz": 84624,
+      "touching_crz_fee_positive": 83786
+    },
+    {
+      "trip_date": "2025-03-03 00:00:00",
+      "valid_rows": 104849,
+      "fee_positive_rows": 73732,
+      "trips_touching_crz": 72072,
+      "touching_crz_fee_positive": 70912
+    },
+    {
+      "trip_date": "2025-03-04 00:00:00",
+      "valid_rows": 118289,
+      "fee_positive_rows": 86881,
+      "trips_touching_crz": 85028,
+      "touching_crz_fee_positive": 83785
+    },
+    {
+      "trip_date": "2025-03-05 00:00:00",
+      "valid_rows": 138230,
+      "fee_positive_rows": 100043,
+      "trips_touching_crz": 97637,
+      "touching_crz_fee_positive": 96343
+    },
+    {
+      "trip_date": "2025-03-06 00:00:00",
+      "valid_rows": 137232,
+      "fee_positive_rows": 102122,
+      "trips_touching_crz": 99863,
+      "touching_crz_fee_positive": 98513
+    },
+    {
+      "trip_date": "2025-03-07 00:00:00",
+      "valid_rows": 128868,
+      "fee_positive_rows": 92635,
+      "trips_touching_crz": 90542,
+      "touching_crz_fee_positive": 89291
+    },
+    {
+      "trip_date": "2025-03-08 00:00:00",
+      "valid_rows": 137452,
+      "fee_positive_rows": 105621,
+      "trips_touching_crz": 103209,
+      "touching_crz_fee_positive": 102367
+    },
+    {
+      "trip_date": "2025-03-09 00:00:00",
+      "valid_rows": 109225,
+      "fee_positive_rows": 79132,
+      "trips_touching_crz": 77127,
+      "touching_crz_fee_positive": 76490
+    },
+    {
+      "trip_date": "2025-03-10 00:00:00",
+      "valid_rows": 98931,
+      "fee_positive_rows": 68857,
+      "trips_touching_crz": 67230,
+      "touching_crz_fee_positive": 66083
+    },
+    {
+      "trip_date": "2025-03-11 00:00:00",
+      "valid_rows": 118123,
+      "fee_positive_rows": 86559,
+      "trips_touching_crz": 84528,
+      "touching_crz_fee_positive": 83386
+    },
+    {
+      "trip_date": "2025-03-12 00:00:00",
+      "valid_rows": 130175,
+      "fee_positive_rows": 97430,
+      "trips_touching_crz": 95215,
+      "touching_crz_fee_positive": 94069
+    },
+    {
+      "trip_date": "2025-03-13 00:00:00",
+      "valid_rows": 146277,
+      "fee_positive_rows": 109904,
+      "trips_touching_crz": 107236,
+      "touching_crz_fee_positive": 106080
+    },
+    {
+      "trip_date": "2025-03-14 00:00:00",
+      "valid_rows": 135243,
+      "fee_positive_rows": 99793,
+      "trips_touching_crz": 97369,
+      "touching_crz_fee_positive": 96335
+    },
+    {
+      "trip_date": "2025-03-15 00:00:00",
+      "valid_rows": 141696,
+      "fee_positive_rows": 111183,
+      "trips_touching_crz": 108530,
+      "touching_crz_fee_positive": 107777
+    },
+    {
+      "trip_date": "2025-03-16 00:00:00",
+      "valid_rows": 110101,
+      "fee_positive_rows": 80318,
+      "trips_touching_crz": 78242,
+      "touching_crz_fee_positive": 77659
+    },
+    {
+      "trip_date": "2025-03-17 00:00:00",
+      "valid_rows": 104626,
+      "fee_positive_rows": 74515,
+      "trips_touching_crz": 72635,
+      "touching_crz_fee_positive": 71607
+    },
+    {
+      "trip_date": "2025-03-18 00:00:00",
+      "valid_rows": 116582,
+      "fee_positive_rows": 87660,
+      "trips_touching_crz": 85697,
+      "touching_crz_fee_positive": 84587
+    },
+    {
+      "trip_date": "2025-03-19 00:00:00",
+      "valid_rows": 120206,
+      "fee_positive_rows": 91832,
+      "trips_touching_crz": 89737,
+      "touching_crz_fee_positive": 88669
+    },
+    {
+      "trip_date": "2025-03-20 00:00:00",
+      "valid_rows": 142638,
+      "fee_positive_rows": 108967,
+      "trips_touching_crz": 106553,
+      "touching_crz_fee_positive": 105405
+    },
+    {
+      "trip_date": "2025-03-21 00:00:00",
+      "valid_rows": 125554,
+      "fee_positive_rows": 93292,
+      "trips_touching_crz": 90984,
+      "touching_crz_fee_positive": 90044
+    },
+    {
+      "trip_date": "2025-03-22 00:00:00",
+      "valid_rows": 132076,
+      "fee_positive_rows": 103122,
+      "trips_touching_crz": 100807,
+      "touching_crz_fee_positive": 100165
+    },
+    {
+      "trip_date": "2025-03-23 00:00:00",
+      "valid_rows": 112184,
+      "fee_positive_rows": 83185,
+      "trips_touching_crz": 81161,
+      "touching_crz_fee_positive": 80529
+    },
+    {
+      "trip_date": "2025-03-24 00:00:00",
+      "valid_rows": 103626,
+      "fee_positive_rows": 74067,
+      "trips_touching_crz": 71884,
+      "touching_crz_fee_positive": 70979
+    },
+    {
+      "trip_date": "2025-03-25 00:00:00",
+      "valid_rows": 112573,
+      "fee_positive_rows": 84375,
+      "trips_touching_crz": 82436,
+      "touching_crz_fee_positive": 81383
+    },
+    {
+      "trip_date": "2025-03-26 00:00:00",
+      "valid_rows": 123322,
+      "fee_positive_rows": 93490,
+      "trips_touching_crz": 91220,
+      "touching_crz_fee_positive": 90198
+    },
+    {
+      "trip_date": "2025-03-27 00:00:00",
+      "valid_rows": 133182,
+      "fee_positive_rows": 101494,
+      "trips_touching_crz": 99061,
+      "touching_crz_fee_positive": 97929
+    },
+    {
+      "trip_date": "2025-03-28 00:00:00",
+      "valid_rows": 127119,
+      "fee_positive_rows": 94384,
+      "trips_touching_crz": 92153,
+      "touching_crz_fee_positive": 91104
+    },
+    {
+      "trip_date": "2025-03-29 00:00:00",
+      "valid_rows": 150889,
+      "fee_positive_rows": 116437,
+      "trips_touching_crz": 113788,
+      "touching_crz_fee_positive": 113052
+    },
+    {
+      "trip_date": "2025-03-30 00:00:00",
+      "valid_rows": 124906,
+      "fee_positive_rows": 90194,
+      "trips_touching_crz": 87419,
+      "touching_crz_fee_positive": 86892
+    },
+    {
+      "trip_date": "2025-03-31 00:00:00",
+      "valid_rows": 107451,
+      "fee_positive_rows": 75395,
+      "trips_touching_crz": 73278,
+      "touching_crz_fee_positive": 72250
+    },
+    {
+      "trip_date": "2025-04-01 00:00:00",
+      "valid_rows": 120939,
+      "fee_positive_rows": 87766,
+      "trips_touching_crz": 85389,
+      "touching_crz_fee_positive": 84408
+    },
+    {
+      "trip_date": "2025-04-02 00:00:00",
+      "valid_rows": 129027,
+      "fee_positive_rows": 96549,
+      "trips_touching_crz": 94233,
+      "touching_crz_fee_positive": 93118
+    },
+    {
+      "trip_date": "2025-04-03 00:00:00",
+      "valid_rows": 130072,
+      "fee_positive_rows": 97808,
+      "trips_touching_crz": 95199,
+      "touching_crz_fee_positive": 94209
+    },
+    {
+      "trip_date": "2025-04-04 00:00:00",
+      "valid_rows": 126545,
+      "fee_positive_rows": 92671,
+      "trips_touching_crz": 90113,
+      "touching_crz_fee_positive": 89121
+    },
+    {
+      "trip_date": "2025-04-05 00:00:00",
+      "valid_rows": 142295,
+      "fee_positive_rows": 109457,
+      "trips_touching_crz": 106562,
+      "touching_crz_fee_positive": 105887
+    },
+    {
+      "trip_date": "2025-04-06 00:00:00",
+      "valid_rows": 113855,
+      "fee_positive_rows": 83164,
+      "trips_touching_crz": 80859,
+      "touching_crz_fee_positive": 80270
+    },
+    {
+      "trip_date": "2025-04-07 00:00:00",
+      "valid_rows": 108730,
+      "fee_positive_rows": 76966,
+      "trips_touching_crz": 74830,
+      "touching_crz_fee_positive": 73750
+    },
+    {
+      "trip_date": "2025-04-08 00:00:00",
+      "valid_rows": 123370,
+      "fee_positive_rows": 91304,
+      "trips_touching_crz": 88886,
+      "touching_crz_fee_positive": 87817
+    },
+    {
+      "trip_date": "2025-04-09 00:00:00",
+      "valid_rows": 128987,
+      "fee_positive_rows": 95924,
+      "trips_touching_crz": 93505,
+      "touching_crz_fee_positive": 92435
+    },
+    {
+      "trip_date": "2025-04-10 00:00:00",
+      "valid_rows": 137991,
+      "fee_positive_rows": 102716,
+      "trips_touching_crz": 99881,
+      "touching_crz_fee_positive": 98860
+    },
+    {
+      "trip_date": "2025-04-11 00:00:00",
+      "valid_rows": 143330,
+      "fee_positive_rows": 104410,
+      "trips_touching_crz": 101474,
+      "touching_crz_fee_positive": 100554
+    },
+    {
+      "trip_date": "2025-04-12 00:00:00",
+      "valid_rows": 137663,
+      "fee_positive_rows": 104647,
+      "trips_touching_crz": 102016,
+      "touching_crz_fee_positive": 101438
+    },
+    {
+      "trip_date": "2025-04-13 00:00:00",
+      "valid_rows": 101620,
+      "fee_positive_rows": 74178,
+      "trips_touching_crz": 72310,
+      "touching_crz_fee_positive": 71773
+    },
+    {
+      "trip_date": "2025-04-14 00:00:00",
+      "valid_rows": 93224,
+      "fee_positive_rows": 66569,
+      "trips_touching_crz": 64939,
+      "touching_crz_fee_positive": 63890
+    },
+    {
+      "trip_date": "2025-04-15 00:00:00",
+      "valid_rows": 114255,
+      "fee_positive_rows": 85376,
+      "trips_touching_crz": 83269,
+      "touching_crz_fee_positive": 82281
+    },
+    {
+      "trip_date": "2025-04-16 00:00:00",
+      "valid_rows": 125530,
+      "fee_positive_rows": 94110,
+      "trips_touching_crz": 91719,
+      "touching_crz_fee_positive": 90665
+    },
+    {
+      "trip_date": "2025-04-17 00:00:00",
+      "valid_rows": 126226,
+      "fee_positive_rows": 95837,
+      "trips_touching_crz": 93577,
+      "touching_crz_fee_positive": 92533
+    },
+    {
+      "trip_date": "2025-04-18 00:00:00",
+      "valid_rows": 116566,
+      "fee_positive_rows": 87147,
+      "trips_touching_crz": 85032,
+      "touching_crz_fee_positive": 84216
+    },
+    {
+      "trip_date": "2025-04-19 00:00:00",
+      "valid_rows": 123738,
+      "fee_positive_rows": 94816,
+      "trips_touching_crz": 92617,
+      "touching_crz_fee_positive": 91925
+    },
+    {
+      "trip_date": "2025-04-20 00:00:00",
+      "valid_rows": 106233,
+      "fee_positive_rows": 76574,
+      "trips_touching_crz": 74575,
+      "touching_crz_fee_positive": 74009
+    },
+    {
+      "trip_date": "2025-04-21 00:00:00",
+      "valid_rows": 100476,
+      "fee_positive_rows": 70792,
+      "trips_touching_crz": 68976,
+      "touching_crz_fee_positive": 67909
+    },
+    {
+      "trip_date": "2025-04-22 00:00:00",
+      "valid_rows": 116563,
+      "fee_positive_rows": 85083,
+      "trips_touching_crz": 82925,
+      "touching_crz_fee_positive": 81849
+    },
+    {
+      "trip_date": "2025-04-23 00:00:00",
+      "valid_rows": 126827,
+      "fee_positive_rows": 94613,
+      "trips_touching_crz": 92172,
+      "touching_crz_fee_positive": 91120
+    },
+    {
+      "trip_date": "2025-04-24 00:00:00",
+      "valid_rows": 138293,
+      "fee_positive_rows": 104194,
+      "trips_touching_crz": 101393,
+      "touching_crz_fee_positive": 100311
+    },
+    {
+      "trip_date": "2025-04-25 00:00:00",
+      "valid_rows": 136944,
+      "fee_positive_rows": 100319,
+      "trips_touching_crz": 97608,
+      "touching_crz_fee_positive": 96624
+    },
+    {
+      "trip_date": "2025-04-26 00:00:00",
+      "valid_rows": 146723,
+      "fee_positive_rows": 114376,
+      "trips_touching_crz": 111250,
+      "touching_crz_fee_positive": 110565
+    },
+    {
+      "trip_date": "2025-04-27 00:00:00",
+      "valid_rows": 129254,
+      "fee_positive_rows": 95400,
+      "trips_touching_crz": 92500,
+      "touching_crz_fee_positive": 91879
+    },
+    {
+      "trip_date": "2025-04-28 00:00:00",
+      "valid_rows": 102510,
+      "fee_positive_rows": 72153,
+      "trips_touching_crz": 69962,
+      "touching_crz_fee_positive": 68949
+    },
+    {
+      "trip_date": "2025-04-29 00:00:00",
+      "valid_rows": 118211,
+      "fee_positive_rows": 86319,
+      "trips_touching_crz": 83945,
+      "touching_crz_fee_positive": 82861
+    },
+    {
+      "trip_date": "2025-04-30 00:00:00",
+      "valid_rows": 130547,
+      "fee_positive_rows": 97130,
+      "trips_touching_crz": 94383,
+      "touching_crz_fee_positive": 93270
+    },
+    {
+      "trip_date": "2025-05-01 00:00:00",
+      "valid_rows": 145291,
+      "fee_positive_rows": 109436,
+      "trips_touching_crz": 106746,
+      "touching_crz_fee_positive": 105544
+    },
+    {
+      "trip_date": "2025-05-02 00:00:00",
+      "valid_rows": 135897,
+      "fee_positive_rows": 99982,
+      "trips_touching_crz": 97286,
+      "touching_crz_fee_positive": 96219
+    },
+    {
+      "trip_date": "2025-05-03 00:00:00",
+      "valid_rows": 150091,
+      "fee_positive_rows": 114531,
+      "trips_touching_crz": 111581,
+      "touching_crz_fee_positive": 110826
+    },
+    {
+      "trip_date": "2025-05-04 00:00:00",
+      "valid_rows": 129619,
+      "fee_positive_rows": 94010,
+      "trips_touching_crz": 90967,
+      "touching_crz_fee_positive": 90433
+    },
+    {
+      "trip_date": "2025-05-05 00:00:00",
+      "valid_rows": 125687,
+      "fee_positive_rows": 88435,
+      "trips_touching_crz": 85611,
+      "touching_crz_fee_positive": 84553
+    },
+    {
+      "trip_date": "2025-05-06 00:00:00",
+      "valid_rows": 133351,
+      "fee_positive_rows": 97258,
+      "trips_touching_crz": 94706,
+      "touching_crz_fee_positive": 93573
+    },
+    {
+      "trip_date": "2025-05-07 00:00:00",
+      "valid_rows": 137945,
+      "fee_positive_rows": 102258,
+      "trips_touching_crz": 99580,
+      "touching_crz_fee_positive": 98387
+    },
+    {
+      "trip_date": "2025-05-08 00:00:00",
+      "valid_rows": 152744,
+      "fee_positive_rows": 114222,
+      "trips_touching_crz": 111263,
+      "touching_crz_fee_positive": 110100
+    },
+    {
+      "trip_date": "2025-05-09 00:00:00",
+      "valid_rows": 149619,
+      "fee_positive_rows": 108280,
+      "trips_touching_crz": 105120,
+      "touching_crz_fee_positive": 104067
+    },
+    {
+      "trip_date": "2025-05-10 00:00:00",
+      "valid_rows": 145306,
+      "fee_positive_rows": 111383,
+      "trips_touching_crz": 108443,
+      "touching_crz_fee_positive": 107610
+    },
+    {
+      "trip_date": "2025-05-11 00:00:00",
+      "valid_rows": 133755,
+      "fee_positive_rows": 97757,
+      "trips_touching_crz": 94843,
+      "touching_crz_fee_positive": 94119
+    },
+    {
+      "trip_date": "2025-05-12 00:00:00",
+      "valid_rows": 118111,
+      "fee_positive_rows": 84607,
+      "trips_touching_crz": 82294,
+      "touching_crz_fee_positive": 81200
+    },
+    {
+      "trip_date": "2025-05-13 00:00:00",
+      "valid_rows": 139416,
+      "fee_positive_rows": 103319,
+      "trips_touching_crz": 100538,
+      "touching_crz_fee_positive": 99385
+    },
+    {
+      "trip_date": "2025-05-14 00:00:00",
+      "valid_rows": 148593,
+      "fee_positive_rows": 110792,
+      "trips_touching_crz": 107674,
+      "touching_crz_fee_positive": 106608
+    },
+    {
+      "trip_date": "2025-05-15 00:00:00",
+      "valid_rows": 154194,
+      "fee_positive_rows": 115755,
+      "trips_touching_crz": 112464,
+      "touching_crz_fee_positive": 111278
+    },
+    {
+      "trip_date": "2025-05-16 00:00:00",
+      "valid_rows": 148834,
+      "fee_positive_rows": 108733,
+      "trips_touching_crz": 105627,
+      "touching_crz_fee_positive": 104580
+    },
+    {
+      "trip_date": "2025-05-17 00:00:00",
+      "valid_rows": 161551,
+      "fee_positive_rows": 121589,
+      "trips_touching_crz": 118130,
+      "touching_crz_fee_positive": 117315
+    },
+    {
+      "trip_date": "2025-05-18 00:00:00",
+      "valid_rows": 129497,
+      "fee_positive_rows": 91812,
+      "trips_touching_crz": 88800,
+      "touching_crz_fee_positive": 88134
+    },
+    {
+      "trip_date": "2025-05-19 00:00:00",
+      "valid_rows": 117527,
+      "fee_positive_rows": 84846,
+      "trips_touching_crz": 82439,
+      "touching_crz_fee_positive": 81448
+    },
+    {
+      "trip_date": "2025-05-20 00:00:00",
+      "valid_rows": 132332,
+      "fee_positive_rows": 98467,
+      "trips_touching_crz": 95579,
+      "touching_crz_fee_positive": 94538
+    },
+    {
+      "trip_date": "2025-05-21 00:00:00",
+      "valid_rows": 144211,
+      "fee_positive_rows": 108223,
+      "trips_touching_crz": 105225,
+      "touching_crz_fee_positive": 104135
+    },
+    {
+      "trip_date": "2025-05-22 00:00:00",
+      "valid_rows": 139579,
+      "fee_positive_rows": 102314,
+      "trips_touching_crz": 99304,
+      "touching_crz_fee_positive": 98247
+    },
+    {
+      "trip_date": "2025-05-23 00:00:00",
+      "valid_rows": 115949,
+      "fee_positive_rows": 83794,
+      "trips_touching_crz": 81511,
+      "touching_crz_fee_positive": 80539
+    },
+    {
+      "trip_date": "2025-05-24 00:00:00",
+      "valid_rows": 97300,
+      "fee_positive_rows": 73892,
+      "trips_touching_crz": 72110,
+      "touching_crz_fee_positive": 71537
+    },
+    {
+      "trip_date": "2025-05-25 00:00:00",
+      "valid_rows": 100137,
+      "fee_positive_rows": 71708,
+      "trips_touching_crz": 69754,
+      "touching_crz_fee_positive": 69220
+    },
+    {
+      "trip_date": "2025-05-26 00:00:00",
+      "valid_rows": 86942,
+      "fee_positive_rows": 60257,
+      "trips_touching_crz": 58233,
+      "touching_crz_fee_positive": 57743
+    },
+    {
+      "trip_date": "2025-05-27 00:00:00",
+      "valid_rows": 114726,
+      "fee_positive_rows": 80526,
+      "trips_touching_crz": 78228,
+      "touching_crz_fee_positive": 77182
+    },
+    {
+      "trip_date": "2025-05-28 00:00:00",
+      "valid_rows": 142331,
+      "fee_positive_rows": 102898,
+      "trips_touching_crz": 99816,
+      "touching_crz_fee_positive": 98762
+    },
+    {
+      "trip_date": "2025-05-29 00:00:00",
+      "valid_rows": 136812,
+      "fee_positive_rows": 100034,
+      "trips_touching_crz": 97060,
+      "touching_crz_fee_positive": 95936
+    },
+    {
+      "trip_date": "2025-05-30 00:00:00",
+      "valid_rows": 134432,
+      "fee_positive_rows": 96121,
+      "trips_touching_crz": 93456,
+      "touching_crz_fee_positive": 92409
+    },
+    {
+      "trip_date": "2025-05-31 00:00:00",
+      "valid_rows": 139626,
+      "fee_positive_rows": 104154,
+      "trips_touching_crz": 101139,
+      "touching_crz_fee_positive": 100446
+    },
+    {
+      "trip_date": "2025-06-01 00:00:00",
+      "valid_rows": 119474,
+      "fee_positive_rows": 85667,
+      "trips_touching_crz": 83184,
+      "touching_crz_fee_positive": 82563
+    },
+    {
+      "trip_date": "2025-06-02 00:00:00",
+      "valid_rows": 104925,
+      "fee_positive_rows": 74463,
+      "trips_touching_crz": 72452,
+      "touching_crz_fee_positive": 71396
+    },
+    {
+      "trip_date": "2025-06-03 00:00:00",
+      "valid_rows": 129210,
+      "fee_positive_rows": 94345,
+      "trips_touching_crz": 91899,
+      "touching_crz_fee_positive": 90877
+    },
+    {
+      "trip_date": "2025-06-04 00:00:00",
+      "valid_rows": 144757,
+      "fee_positive_rows": 105839,
+      "trips_touching_crz": 102806,
+      "touching_crz_fee_positive": 101570
+    },
+    {
+      "trip_date": "2025-06-05 00:00:00",
+      "valid_rows": 160468,
+      "fee_positive_rows": 118706,
+      "trips_touching_crz": 115593,
+      "touching_crz_fee_positive": 114299
+    },
+    {
+      "trip_date": "2025-06-06 00:00:00",
+      "valid_rows": 146970,
+      "fee_positive_rows": 106732,
+      "trips_touching_crz": 103706,
+      "touching_crz_fee_positive": 102550
+    },
+    {
+      "trip_date": "2025-06-07 00:00:00",
+      "valid_rows": 147262,
+      "fee_positive_rows": 111063,
+      "trips_touching_crz": 107959,
+      "touching_crz_fee_positive": 107193
+    },
+    {
+      "trip_date": "2025-06-08 00:00:00",
+      "valid_rows": 125769,
+      "fee_positive_rows": 91149,
+      "trips_touching_crz": 88595,
+      "touching_crz_fee_positive": 87889
+    },
+    {
+      "trip_date": "2025-06-09 00:00:00",
+      "valid_rows": 117531,
+      "fee_positive_rows": 84855,
+      "trips_touching_crz": 82523,
+      "touching_crz_fee_positive": 81396
+    },
+    {
+      "trip_date": "2025-06-10 00:00:00",
+      "valid_rows": 129203,
+      "fee_positive_rows": 95535,
+      "trips_touching_crz": 93005,
+      "touching_crz_fee_positive": 91845
+    },
+    {
+      "trip_date": "2025-06-11 00:00:00",
+      "valid_rows": 138691,
+      "fee_positive_rows": 103026,
+      "trips_touching_crz": 100215,
+      "touching_crz_fee_positive": 99110
+    },
+    {
+      "trip_date": "2025-06-12 00:00:00",
+      "valid_rows": 152216,
+      "fee_positive_rows": 114699,
+      "trips_touching_crz": 111516,
+      "touching_crz_fee_positive": 110322
+    },
+    {
+      "trip_date": "2025-06-13 00:00:00",
+      "valid_rows": 133239,
+      "fee_positive_rows": 98462,
+      "trips_touching_crz": 95923,
+      "touching_crz_fee_positive": 94834
+    },
+    {
+      "trip_date": "2025-06-14 00:00:00",
+      "valid_rows": 132096,
+      "fee_positive_rows": 100157,
+      "trips_touching_crz": 97240,
+      "touching_crz_fee_positive": 96529
+    },
+    {
+      "trip_date": "2025-06-15 00:00:00",
+      "valid_rows": 112778,
+      "fee_positive_rows": 82087,
+      "trips_touching_crz": 79710,
+      "touching_crz_fee_positive": 79059
+    },
+    {
+      "trip_date": "2025-06-16 00:00:00",
+      "valid_rows": 109753,
+      "fee_positive_rows": 78665,
+      "trips_touching_crz": 76672,
+      "touching_crz_fee_positive": 75614
+    },
+    {
+      "trip_date": "2025-06-17 00:00:00",
+      "valid_rows": 124797,
+      "fee_positive_rows": 92858,
+      "trips_touching_crz": 90430,
+      "touching_crz_fee_positive": 89361
+    },
+    {
+      "trip_date": "2025-06-18 00:00:00",
+      "valid_rows": 143387,
+      "fee_positive_rows": 108478,
+      "trips_touching_crz": 105694,
+      "touching_crz_fee_positive": 104468
+    },
+    {
+      "trip_date": "2025-06-19 00:00:00",
+      "valid_rows": 130464,
+      "fee_positive_rows": 97623,
+      "trips_touching_crz": 94747,
+      "touching_crz_fee_positive": 93952
+    },
+    {
+      "trip_date": "2025-06-20 00:00:00",
+      "valid_rows": 126985,
+      "fee_positive_rows": 92688,
+      "trips_touching_crz": 90374,
+      "touching_crz_fee_positive": 89235
+    },
+    {
+      "trip_date": "2025-06-21 00:00:00",
+      "valid_rows": 140316,
+      "fee_positive_rows": 106447,
+      "trips_touching_crz": 103781,
+      "touching_crz_fee_positive": 103014
+    },
+    {
+      "trip_date": "2025-06-22 00:00:00",
+      "valid_rows": 121517,
+      "fee_positive_rows": 87589,
+      "trips_touching_crz": 85170,
+      "touching_crz_fee_positive": 84547
+    },
+    {
+      "trip_date": "2025-06-23 00:00:00",
+      "valid_rows": 127395,
+      "fee_positive_rows": 91352,
+      "trips_touching_crz": 88989,
+      "touching_crz_fee_positive": 87911
+    },
+    {
+      "trip_date": "2025-06-24 00:00:00",
+      "valid_rows": 142343,
+      "fee_positive_rows": 106280,
+      "trips_touching_crz": 103446,
+      "touching_crz_fee_positive": 102286
+    },
+    {
+      "trip_date": "2025-06-25 00:00:00",
+      "valid_rows": 143870,
+      "fee_positive_rows": 108866,
+      "trips_touching_crz": 106141,
+      "touching_crz_fee_positive": 105005
+    },
+    {
+      "trip_date": "2025-06-26 00:00:00",
+      "valid_rows": 139539,
+      "fee_positive_rows": 105832,
+      "trips_touching_crz": 103105,
+      "touching_crz_fee_positive": 101976
+    },
+    {
+      "trip_date": "2025-06-27 00:00:00",
+      "valid_rows": 125996,
+      "fee_positive_rows": 94221,
+      "trips_touching_crz": 91987,
+      "touching_crz_fee_positive": 90963
+    },
+    {
+      "trip_date": "2025-06-28 00:00:00",
+      "valid_rows": 129279,
+      "fee_positive_rows": 99604,
+      "trips_touching_crz": 97328,
+      "touching_crz_fee_positive": 96567
+    },
+    {
+      "trip_date": "2025-06-29 00:00:00",
+      "valid_rows": 116852,
+      "fee_positive_rows": 85237,
+      "trips_touching_crz": 82823,
+      "touching_crz_fee_positive": 82145
+    },
+    {
+      "trip_date": "2025-06-30 00:00:00",
+      "valid_rows": 102901,
+      "fee_positive_rows": 74885,
+      "trips_touching_crz": 73094,
+      "touching_crz_fee_positive": 72052
+    },
+    {
+      "trip_date": "2025-07-01 00:00:00",
+      "valid_rows": 120024,
+      "fee_positive_rows": 89748,
+      "trips_touching_crz": 87393,
+      "touching_crz_fee_positive": 86402
+    },
+    {
+      "trip_date": "2025-07-02 00:00:00",
+      "valid_rows": 102908,
+      "fee_positive_rows": 75236,
+      "trips_touching_crz": 73429,
+      "touching_crz_fee_positive": 72465
+    },
+    {
+      "trip_date": "2025-07-03 00:00:00",
+      "valid_rows": 95810,
+      "fee_positive_rows": 67567,
+      "trips_touching_crz": 65974,
+      "touching_crz_fee_positive": 64963
+    },
+    {
+      "trip_date": "2025-07-04 00:00:00",
+      "valid_rows": 78167,
+      "fee_positive_rows": 54652,
+      "trips_touching_crz": 53276,
+      "touching_crz_fee_positive": 52770
+    },
+    {
+      "trip_date": "2025-07-05 00:00:00",
+      "valid_rows": 85146,
+      "fee_positive_rows": 59996,
+      "trips_touching_crz": 58607,
+      "touching_crz_fee_positive": 57933
+    },
+    {
+      "trip_date": "2025-07-06 00:00:00",
+      "valid_rows": 87085,
+      "fee_positive_rows": 61928,
+      "trips_touching_crz": 60337,
+      "touching_crz_fee_positive": 59757
+    },
+    {
+      "trip_date": "2025-07-07 00:00:00",
+      "valid_rows": 94063,
+      "fee_positive_rows": 67066,
+      "trips_touching_crz": 65540,
+      "touching_crz_fee_positive": 64456
+    },
+    {
+      "trip_date": "2025-07-08 00:00:00",
+      "valid_rows": 120623,
+      "fee_positive_rows": 89275,
+      "trips_touching_crz": 86904,
+      "touching_crz_fee_positive": 85877
+    },
+    {
+      "trip_date": "2025-07-09 00:00:00",
+      "valid_rows": 124377,
+      "fee_positive_rows": 93636,
+      "trips_touching_crz": 91283,
+      "touching_crz_fee_positive": 90166
+    },
+    {
+      "trip_date": "2025-07-10 00:00:00",
+      "valid_rows": 118276,
+      "fee_positive_rows": 89556,
+      "trips_touching_crz": 87545,
+      "touching_crz_fee_positive": 86417
+    },
+    {
+      "trip_date": "2025-07-11 00:00:00",
+      "valid_rows": 113077,
+      "fee_positive_rows": 84230,
+      "trips_touching_crz": 82345,
+      "touching_crz_fee_positive": 81214
+    },
+    {
+      "trip_date": "2025-07-12 00:00:00",
+      "valid_rows": 122927,
+      "fee_positive_rows": 94035,
+      "trips_touching_crz": 91652,
+      "touching_crz_fee_positive": 90943
+    },
+    {
+      "trip_date": "2025-07-13 00:00:00",
+      "valid_rows": 107099,
+      "fee_positive_rows": 78339,
+      "trips_touching_crz": 76137,
+      "touching_crz_fee_positive": 75590
+    },
+    {
+      "trip_date": "2025-07-14 00:00:00",
+      "valid_rows": 122894,
+      "fee_positive_rows": 89164,
+      "trips_touching_crz": 86570,
+      "touching_crz_fee_positive": 85436
+    },
+    {
+      "trip_date": "2025-07-15 00:00:00",
+      "valid_rows": 121913,
+      "fee_positive_rows": 91966,
+      "trips_touching_crz": 89757,
+      "touching_crz_fee_positive": 88641
+    },
+    {
+      "trip_date": "2025-07-16 00:00:00",
+      "valid_rows": 131948,
+      "fee_positive_rows": 101084,
+      "trips_touching_crz": 98908,
+      "touching_crz_fee_positive": 97686
+    },
+    {
+      "trip_date": "2025-07-17 00:00:00",
+      "valid_rows": 134392,
+      "fee_positive_rows": 103449,
+      "trips_touching_crz": 101238,
+      "touching_crz_fee_positive": 99983
+    },
+    {
+      "trip_date": "2025-07-18 00:00:00",
+      "valid_rows": 116513,
+      "fee_positive_rows": 87531,
+      "trips_touching_crz": 85776,
+      "touching_crz_fee_positive": 84564
+    },
+    {
+      "trip_date": "2025-07-19 00:00:00",
+      "valid_rows": 123426,
+      "fee_positive_rows": 94463,
+      "trips_touching_crz": 92215,
+      "touching_crz_fee_positive": 91502
+    },
+    {
+      "trip_date": "2025-07-20 00:00:00",
+      "valid_rows": 111619,
+      "fee_positive_rows": 82560,
+      "trips_touching_crz": 80478,
+      "touching_crz_fee_positive": 79820
+    },
+    {
+      "trip_date": "2025-07-21 00:00:00",
+      "valid_rows": 101444,
+      "fee_positive_rows": 73644,
+      "trips_touching_crz": 71939,
+      "touching_crz_fee_positive": 70784
+    },
+    {
+      "trip_date": "2025-07-22 00:00:00",
+      "valid_rows": 112699,
+      "fee_positive_rows": 85042,
+      "trips_touching_crz": 83080,
+      "touching_crz_fee_positive": 81921
+    },
+    {
+      "trip_date": "2025-07-23 00:00:00",
+      "valid_rows": 119283,
+      "fee_positive_rows": 91336,
+      "trips_touching_crz": 89418,
+      "touching_crz_fee_positive": 88164
+    },
+    {
+      "trip_date": "2025-07-24 00:00:00",
+      "valid_rows": 122861,
+      "fee_positive_rows": 94527,
+      "trips_touching_crz": 92640,
+      "touching_crz_fee_positive": 91404
+    },
+    {
+      "trip_date": "2025-07-25 00:00:00",
+      "valid_rows": 123719,
+      "fee_positive_rows": 93202,
+      "trips_touching_crz": 91173,
+      "touching_crz_fee_positive": 90048
+    },
+    {
+      "trip_date": "2025-07-26 00:00:00",
+      "valid_rows": 125914,
+      "fee_positive_rows": 96472,
+      "trips_touching_crz": 94361,
+      "touching_crz_fee_positive": 93638
+    },
+    {
+      "trip_date": "2025-07-27 00:00:00",
+      "valid_rows": 107037,
+      "fee_positive_rows": 78954,
+      "trips_touching_crz": 76986,
+      "touching_crz_fee_positive": 76403
+    },
+    {
+      "trip_date": "2025-07-28 00:00:00",
+      "valid_rows": 109963,
+      "fee_positive_rows": 80629,
+      "trips_touching_crz": 78795,
+      "touching_crz_fee_positive": 77562
+    },
+    {
+      "trip_date": "2025-07-29 00:00:00",
+      "valid_rows": 126462,
+      "fee_positive_rows": 96003,
+      "trips_touching_crz": 93891,
+      "touching_crz_fee_positive": 92686
+    },
+    {
+      "trip_date": "2025-07-30 00:00:00",
+      "valid_rows": 130152,
+      "fee_positive_rows": 99573,
+      "trips_touching_crz": 97212,
+      "touching_crz_fee_positive": 96096
+    },
+    {
+      "trip_date": "2025-07-31 00:00:00",
+      "valid_rows": 128010,
+      "fee_positive_rows": 96458,
+      "trips_touching_crz": 94057,
+      "touching_crz_fee_positive": 93000
+    },
+    {
+      "trip_date": "2025-08-01 00:00:00",
+      "valid_rows": 111661,
+      "fee_positive_rows": 82415,
+      "trips_touching_crz": 80440,
+      "touching_crz_fee_positive": 79471
+    },
+    {
+      "trip_date": "2025-08-02 00:00:00",
+      "valid_rows": 115570,
+      "fee_positive_rows": 86981,
+      "trips_touching_crz": 84881,
+      "touching_crz_fee_positive": 84183
+    },
+    {
+      "trip_date": "2025-08-03 00:00:00",
+      "valid_rows": 100185,
+      "fee_positive_rows": 73434,
+      "trips_touching_crz": 71755,
+      "touching_crz_fee_positive": 71103
+    },
+    {
+      "trip_date": "2025-08-04 00:00:00",
+      "valid_rows": 95709,
+      "fee_positive_rows": 69766,
+      "trips_touching_crz": 68312,
+      "touching_crz_fee_positive": 67250
+    },
+    {
+      "trip_date": "2025-08-05 00:00:00",
+      "valid_rows": 107716,
+      "fee_positive_rows": 81586,
+      "trips_touching_crz": 79853,
+      "touching_crz_fee_positive": 78774
+    },
+    {
+      "trip_date": "2025-08-06 00:00:00",
+      "valid_rows": 116198,
+      "fee_positive_rows": 88263,
+      "trips_touching_crz": 86548,
+      "touching_crz_fee_positive": 85188
+    },
+    {
+      "trip_date": "2025-08-07 00:00:00",
+      "valid_rows": 111449,
+      "fee_positive_rows": 84436,
+      "trips_touching_crz": 82935,
+      "touching_crz_fee_positive": 81572
+    },
+    {
+      "trip_date": "2025-08-08 00:00:00",
+      "valid_rows": 105111,
+      "fee_positive_rows": 77934,
+      "trips_touching_crz": 76364,
+      "touching_crz_fee_positive": 75220
+    },
+    {
+      "trip_date": "2025-08-09 00:00:00",
+      "valid_rows": 103737,
+      "fee_positive_rows": 78386,
+      "trips_touching_crz": 76789,
+      "touching_crz_fee_positive": 76010
+    },
+    {
+      "trip_date": "2025-08-10 00:00:00",
+      "valid_rows": 92769,
+      "fee_positive_rows": 66464,
+      "trips_touching_crz": 65238,
+      "touching_crz_fee_positive": 64174
+    },
+    {
+      "trip_date": "2025-08-11 00:00:00",
+      "valid_rows": 91009,
+      "fee_positive_rows": 64596,
+      "trips_touching_crz": 64034,
+      "touching_crz_fee_positive": 62077
+    },
+    {
+      "trip_date": "2025-08-12 00:00:00",
+      "valid_rows": 105202,
+      "fee_positive_rows": 78182,
+      "trips_touching_crz": 76670,
+      "touching_crz_fee_positive": 75338
+    },
+    {
+      "trip_date": "2025-08-13 00:00:00",
+      "valid_rows": 122811,
+      "fee_positive_rows": 92743,
+      "trips_touching_crz": 90704,
+      "touching_crz_fee_positive": 89405
+    },
+    {
+      "trip_date": "2025-08-14 00:00:00",
+      "valid_rows": 112707,
+      "fee_positive_rows": 84477,
+      "trips_touching_crz": 82718,
+      "touching_crz_fee_positive": 81454
+    },
+    {
+      "trip_date": "2025-08-15 00:00:00",
+      "valid_rows": 107277,
+      "fee_positive_rows": 78356,
+      "trips_touching_crz": 76743,
+      "touching_crz_fee_positive": 75558
+    },
+    {
+      "trip_date": "2025-08-16 00:00:00",
+      "valid_rows": 109712,
+      "fee_positive_rows": 83632,
+      "trips_touching_crz": 81851,
+      "touching_crz_fee_positive": 81067
+    },
+    {
+      "trip_date": "2025-08-17 00:00:00",
+      "valid_rows": 103734,
+      "fee_positive_rows": 75999,
+      "trips_touching_crz": 74220,
+      "touching_crz_fee_positive": 73575
+    },
+    {
+      "trip_date": "2025-08-18 00:00:00",
+      "valid_rows": 82626,
+      "fee_positive_rows": 57807,
+      "trips_touching_crz": 56779,
+      "touching_crz_fee_positive": 55553
+    },
+    {
+      "trip_date": "2025-08-19 00:00:00",
+      "valid_rows": 95152,
+      "fee_positive_rows": 69242,
+      "trips_touching_crz": 67935,
+      "touching_crz_fee_positive": 66709
+    },
+    {
+      "trip_date": "2025-08-20 00:00:00",
+      "valid_rows": 116285,
+      "fee_positive_rows": 87957,
+      "trips_touching_crz": 86136,
+      "touching_crz_fee_positive": 84820
+    },
+    {
+      "trip_date": "2025-08-21 00:00:00",
+      "valid_rows": 100433,
+      "fee_positive_rows": 74755,
+      "trips_touching_crz": 73483,
+      "touching_crz_fee_positive": 72090
+    },
+    {
+      "trip_date": "2025-08-22 00:00:00",
+      "valid_rows": 96285,
+      "fee_positive_rows": 70689,
+      "trips_touching_crz": 69551,
+      "touching_crz_fee_positive": 68244
+    },
+    {
+      "trip_date": "2025-08-23 00:00:00",
+      "valid_rows": 101782,
+      "fee_positive_rows": 77683,
+      "trips_touching_crz": 76071,
+      "touching_crz_fee_positive": 75372
+    },
+    {
+      "trip_date": "2025-08-24 00:00:00",
+      "valid_rows": 98036,
+      "fee_positive_rows": 72266,
+      "trips_touching_crz": 70577,
+      "touching_crz_fee_positive": 69914
+    },
+    {
+      "trip_date": "2025-08-25 00:00:00",
+      "valid_rows": 89905,
+      "fee_positive_rows": 62920,
+      "trips_touching_crz": 61750,
+      "touching_crz_fee_positive": 60379
+    },
+    {
+      "trip_date": "2025-08-26 00:00:00",
+      "valid_rows": 98475,
+      "fee_positive_rows": 71868,
+      "trips_touching_crz": 70513,
+      "touching_crz_fee_positive": 69106
+    },
+    {
+      "trip_date": "2025-08-27 00:00:00",
+      "valid_rows": 103522,
+      "fee_positive_rows": 75790,
+      "trips_touching_crz": 74355,
+      "touching_crz_fee_positive": 72955
+    },
+    {
+      "trip_date": "2025-08-28 00:00:00",
+      "valid_rows": 105974,
+      "fee_positive_rows": 77733,
+      "trips_touching_crz": 76191,
+      "touching_crz_fee_positive": 74761
+    },
+    {
+      "trip_date": "2025-08-29 00:00:00",
+      "valid_rows": 102516,
+      "fee_positive_rows": 74854,
+      "trips_touching_crz": 73449,
+      "touching_crz_fee_positive": 72174
+    },
+    {
+      "trip_date": "2025-08-30 00:00:00",
+      "valid_rows": 105130,
+      "fee_positive_rows": 79124,
+      "trips_touching_crz": 77293,
+      "touching_crz_fee_positive": 76448
+    },
+    {
+      "trip_date": "2025-08-31 00:00:00",
+      "valid_rows": 99346,
+      "fee_positive_rows": 72055,
+      "trips_touching_crz": 70146,
+      "touching_crz_fee_positive": 69441
+    },
+    {
+      "trip_date": "2025-09-01 00:00:00",
+      "valid_rows": 87612,
+      "fee_positive_rows": 62531,
+      "trips_touching_crz": 60403,
+      "touching_crz_fee_positive": 59936
+    },
+    {
+      "trip_date": "2025-09-02 00:00:00",
+      "valid_rows": 109030,
+      "fee_positive_rows": 77605,
+      "trips_touching_crz": 75556,
+      "touching_crz_fee_positive": 74178
+    },
+    {
+      "trip_date": "2025-09-03 00:00:00",
+      "valid_rows": 121455,
+      "fee_positive_rows": 88969,
+      "trips_touching_crz": 87164,
+      "touching_crz_fee_positive": 85662
+    },
+    {
+      "trip_date": "2025-09-04 00:00:00",
+      "valid_rows": 138199,
+      "fee_positive_rows": 104687,
+      "trips_touching_crz": 102431,
+      "touching_crz_fee_positive": 100997
+    },
+    {
+      "trip_date": "2025-09-05 00:00:00",
+      "valid_rows": 134181,
+      "fee_positive_rows": 99598,
+      "trips_touching_crz": 97514,
+      "touching_crz_fee_positive": 96069
+    },
+    {
+      "trip_date": "2025-09-06 00:00:00",
+      "valid_rows": 134316,
+      "fee_positive_rows": 103816,
+      "trips_touching_crz": 101356,
+      "touching_crz_fee_positive": 100434
+    },
+    {
+      "trip_date": "2025-09-07 00:00:00",
+      "valid_rows": 116533,
+      "fee_positive_rows": 86943,
+      "trips_touching_crz": 84376,
+      "touching_crz_fee_positive": 83593
+    },
+    {
+      "trip_date": "2025-09-08 00:00:00",
+      "valid_rows": 113969,
+      "fee_positive_rows": 82237,
+      "trips_touching_crz": 80431,
+      "touching_crz_fee_positive": 78906
+    },
+    {
+      "trip_date": "2025-09-09 00:00:00",
+      "valid_rows": 129239,
+      "fee_positive_rows": 96019,
+      "trips_touching_crz": 94189,
+      "touching_crz_fee_positive": 92519
+    },
+    {
+      "trip_date": "2025-09-10 00:00:00",
+      "valid_rows": 139646,
+      "fee_positive_rows": 105352,
+      "trips_touching_crz": 103116,
+      "touching_crz_fee_positive": 101501
+    },
+    {
+      "trip_date": "2025-09-11 00:00:00",
+      "valid_rows": 142184,
+      "fee_positive_rows": 106734,
+      "trips_touching_crz": 104237,
+      "touching_crz_fee_positive": 102788
+    },
+    {
+      "trip_date": "2025-09-12 00:00:00",
+      "valid_rows": 146495,
+      "fee_positive_rows": 110059,
+      "trips_touching_crz": 107777,
+      "touching_crz_fee_positive": 106318
+    },
+    {
+      "trip_date": "2025-09-13 00:00:00",
+      "valid_rows": 151000,
+      "fee_positive_rows": 119591,
+      "trips_touching_crz": 117093,
+      "touching_crz_fee_positive": 115984
+    },
+    {
+      "trip_date": "2025-09-14 00:00:00",
+      "valid_rows": 131169,
+      "fee_positive_rows": 99149,
+      "trips_touching_crz": 96752,
+      "touching_crz_fee_positive": 95872
+    },
+    {
+      "trip_date": "2025-09-15 00:00:00",
+      "valid_rows": 118480,
+      "fee_positive_rows": 85740,
+      "trips_touching_crz": 83982,
+      "touching_crz_fee_positive": 82343
+    },
+    {
+      "trip_date": "2025-09-16 00:00:00",
+      "valid_rows": 132128,
+      "fee_positive_rows": 98474,
+      "trips_touching_crz": 96340,
+      "touching_crz_fee_positive": 94792
+    },
+    {
+      "trip_date": "2025-09-17 00:00:00",
+      "valid_rows": 137943,
+      "fee_positive_rows": 103239,
+      "trips_touching_crz": 100844,
+      "touching_crz_fee_positive": 99241
+    },
+    {
+      "trip_date": "2025-09-18 00:00:00",
+      "valid_rows": 148009,
+      "fee_positive_rows": 110461,
+      "trips_touching_crz": 107744,
+      "touching_crz_fee_positive": 106209
+    },
+    {
+      "trip_date": "2025-09-19 00:00:00",
+      "valid_rows": 142269,
+      "fee_positive_rows": 105625,
+      "trips_touching_crz": 103285,
+      "touching_crz_fee_positive": 101739
+    },
+    {
+      "trip_date": "2025-09-20 00:00:00",
+      "valid_rows": 143901,
+      "fee_positive_rows": 111414,
+      "trips_touching_crz": 108466,
+      "touching_crz_fee_positive": 107415
+    },
+    {
+      "trip_date": "2025-09-21 00:00:00",
+      "valid_rows": 125191,
+      "fee_positive_rows": 92260,
+      "trips_touching_crz": 89682,
+      "touching_crz_fee_positive": 88754
+    },
+    {
+      "trip_date": "2025-09-22 00:00:00",
+      "valid_rows": 109384,
+      "fee_positive_rows": 74705,
+      "trips_touching_crz": 72971,
+      "touching_crz_fee_positive": 71424
+    },
+    {
+      "trip_date": "2025-09-23 00:00:00",
+      "valid_rows": 106774,
+      "fee_positive_rows": 74608,
+      "trips_touching_crz": 73150,
+      "touching_crz_fee_positive": 71546
+    },
+    {
+      "trip_date": "2025-09-24 00:00:00",
+      "valid_rows": 124358,
+      "fee_positive_rows": 91481,
+      "trips_touching_crz": 89613,
+      "touching_crz_fee_positive": 87941
+    },
+    {
+      "trip_date": "2025-09-25 00:00:00",
+      "valid_rows": 139945,
+      "fee_positive_rows": 102907,
+      "trips_touching_crz": 100833,
+      "touching_crz_fee_positive": 98952
+    },
+    {
+      "trip_date": "2025-09-26 00:00:00",
+      "valid_rows": 141442,
+      "fee_positive_rows": 103490,
+      "trips_touching_crz": 101319,
+      "touching_crz_fee_positive": 99701
+    },
+    {
+      "trip_date": "2025-09-27 00:00:00",
+      "valid_rows": 148713,
+      "fee_positive_rows": 114967,
+      "trips_touching_crz": 112213,
+      "touching_crz_fee_positive": 111129
+    },
+    {
+      "trip_date": "2025-09-28 00:00:00",
+      "valid_rows": 124676,
+      "fee_positive_rows": 92678,
+      "trips_touching_crz": 90137,
+      "touching_crz_fee_positive": 89295
+    },
+    {
+      "trip_date": "2025-09-29 00:00:00",
+      "valid_rows": 114064,
+      "fee_positive_rows": 79280,
+      "trips_touching_crz": 77627,
+      "touching_crz_fee_positive": 75799
+    },
+    {
+      "trip_date": "2025-09-30 00:00:00",
+      "valid_rows": 129066,
+      "fee_positive_rows": 93222,
+      "trips_touching_crz": 91003,
+      "touching_crz_fee_positive": 89382
+    },
+    {
+      "trip_date": "2025-10-01 00:00:00",
+      "valid_rows": 124405,
+      "fee_positive_rows": 88726,
+      "trips_touching_crz": 86866,
+      "touching_crz_fee_positive": 85180
+    },
+    {
+      "trip_date": "2025-10-02 00:00:00",
+      "valid_rows": 121556,
+      "fee_positive_rows": 87281,
+      "trips_touching_crz": 85553,
+      "touching_crz_fee_positive": 84005
+    },
+    {
+      "trip_date": "2025-10-03 00:00:00",
+      "valid_rows": 130697,
+      "fee_positive_rows": 94966,
+      "trips_touching_crz": 92606,
+      "touching_crz_fee_positive": 91099
+    },
+    {
+      "trip_date": "2025-10-04 00:00:00",
+      "valid_rows": 134301,
+      "fee_positive_rows": 102988,
+      "trips_touching_crz": 100405,
+      "touching_crz_fee_positive": 99386
+    },
+    {
+      "trip_date": "2025-10-05 00:00:00",
+      "valid_rows": 115126,
+      "fee_positive_rows": 83275,
+      "trips_touching_crz": 80936,
+      "touching_crz_fee_positive": 80053
+    },
+    {
+      "trip_date": "2025-10-06 00:00:00",
+      "valid_rows": 110784,
+      "fee_positive_rows": 78611,
+      "trips_touching_crz": 76889,
+      "touching_crz_fee_positive": 75259
+    },
+    {
+      "trip_date": "2025-10-07 00:00:00",
+      "valid_rows": 124076,
+      "fee_positive_rows": 92009,
+      "trips_touching_crz": 90292,
+      "touching_crz_fee_positive": 88613
+    },
+    {
+      "trip_date": "2025-10-08 00:00:00",
+      "valid_rows": 137122,
+      "fee_positive_rows": 102962,
+      "trips_touching_crz": 100860,
+      "touching_crz_fee_positive": 99102
+    },
+    {
+      "trip_date": "2025-10-09 00:00:00",
+      "valid_rows": 149089,
+      "fee_positive_rows": 111154,
+      "trips_touching_crz": 108531,
+      "touching_crz_fee_positive": 106875
+    },
+    {
+      "trip_date": "2025-10-10 00:00:00",
+      "valid_rows": 143124,
+      "fee_positive_rows": 106302,
+      "trips_touching_crz": 104211,
+      "touching_crz_fee_positive": 102330
+    },
+    {
+      "trip_date": "2025-10-11 00:00:00",
+      "valid_rows": 140702,
+      "fee_positive_rows": 110858,
+      "trips_touching_crz": 108099,
+      "touching_crz_fee_positive": 107095
+    },
+    {
+      "trip_date": "2025-10-12 00:00:00",
+      "valid_rows": 118066,
+      "fee_positive_rows": 90582,
+      "trips_touching_crz": 88354,
+      "touching_crz_fee_positive": 87527
+    },
+    {
+      "trip_date": "2025-10-13 00:00:00",
+      "valid_rows": 102157,
+      "fee_positive_rows": 74356,
+      "trips_touching_crz": 71999,
+      "touching_crz_fee_positive": 71286
+    },
+    {
+      "trip_date": "2025-10-14 00:00:00",
+      "valid_rows": 128210,
+      "fee_positive_rows": 93507,
+      "trips_touching_crz": 91494,
+      "touching_crz_fee_positive": 89874
+    },
+    {
+      "trip_date": "2025-10-15 00:00:00",
+      "valid_rows": 134828,
+      "fee_positive_rows": 99961,
+      "trips_touching_crz": 98271,
+      "touching_crz_fee_positive": 96306
+    },
+    {
+      "trip_date": "2025-10-16 00:00:00",
+      "valid_rows": 148111,
+      "fee_positive_rows": 110795,
+      "trips_touching_crz": 108358,
+      "touching_crz_fee_positive": 106405
+    },
+    {
+      "trip_date": "2025-10-17 00:00:00",
+      "valid_rows": 140687,
+      "fee_positive_rows": 103773,
+      "trips_touching_crz": 101766,
+      "touching_crz_fee_positive": 99783
+    },
+    {
+      "trip_date": "2025-10-18 00:00:00",
+      "valid_rows": 138735,
+      "fee_positive_rows": 107169,
+      "trips_touching_crz": 104257,
+      "touching_crz_fee_positive": 103221
+    },
+    {
+      "trip_date": "2025-10-19 00:00:00",
+      "valid_rows": 125364,
+      "fee_positive_rows": 93718,
+      "trips_touching_crz": 91097,
+      "touching_crz_fee_positive": 90214
+    },
+    {
+      "trip_date": "2025-10-20 00:00:00",
+      "valid_rows": 105801,
+      "fee_positive_rows": 75151,
+      "trips_touching_crz": 73988,
+      "touching_crz_fee_positive": 72058
+    },
+    {
+      "trip_date": "2025-10-21 00:00:00",
+      "valid_rows": 120349,
+      "fee_positive_rows": 87180,
+      "trips_touching_crz": 85408,
+      "touching_crz_fee_positive": 83583
+    },
+    {
+      "trip_date": "2025-10-22 00:00:00",
+      "valid_rows": 131646,
+      "fee_positive_rows": 97758,
+      "trips_touching_crz": 95814,
+      "touching_crz_fee_positive": 93969
+    },
+    {
+      "trip_date": "2025-10-23 00:00:00",
+      "valid_rows": 141364,
+      "fee_positive_rows": 104919,
+      "trips_touching_crz": 102806,
+      "touching_crz_fee_positive": 100617
+    },
+    {
+      "trip_date": "2025-10-24 00:00:00",
+      "valid_rows": 131226,
+      "fee_positive_rows": 94764,
+      "trips_touching_crz": 93002,
+      "touching_crz_fee_positive": 90967
+    },
+    {
+      "trip_date": "2025-10-25 00:00:00",
+      "valid_rows": 127530,
+      "fee_positive_rows": 97953,
+      "trips_touching_crz": 95772,
+      "touching_crz_fee_positive": 94712
+    },
+    {
+      "trip_date": "2025-10-26 00:00:00",
+      "valid_rows": 112801,
+      "fee_positive_rows": 84272,
+      "trips_touching_crz": 82050,
+      "touching_crz_fee_positive": 81115
+    },
+    {
+      "trip_date": "2025-10-27 00:00:00",
+      "valid_rows": 108238,
+      "fee_positive_rows": 76127,
+      "trips_touching_crz": 75005,
+      "touching_crz_fee_positive": 72803
+    },
+    {
+      "trip_date": "2025-10-28 00:00:00",
+      "valid_rows": 121120,
+      "fee_positive_rows": 87741,
+      "trips_touching_crz": 86127,
+      "touching_crz_fee_positive": 83969
+    },
+    {
+      "trip_date": "2025-10-29 00:00:00",
+      "valid_rows": 128740,
+      "fee_positive_rows": 94132,
+      "trips_touching_crz": 92605,
+      "touching_crz_fee_positive": 90475
+    },
+    {
+      "trip_date": "2025-10-30 00:00:00",
+      "valid_rows": 135537,
+      "fee_positive_rows": 99838,
+      "trips_touching_crz": 97755,
+      "touching_crz_fee_positive": 95739
+    },
+    {
+      "trip_date": "2025-10-31 00:00:00",
+      "valid_rows": 146119,
+      "fee_positive_rows": 102591,
+      "trips_touching_crz": 100378,
+      "touching_crz_fee_positive": 98407
+    },
+    {
+      "trip_date": "2025-11-01 00:00:00",
+      "valid_rows": 146830,
+      "fee_positive_rows": 109689,
+      "trips_touching_crz": 106750,
+      "touching_crz_fee_positive": 105709
+    },
+    {
+      "trip_date": "2025-11-02 00:00:00",
+      "valid_rows": 131721,
+      "fee_positive_rows": 99590,
+      "trips_touching_crz": 96177,
+      "touching_crz_fee_positive": 95348
+    },
+    {
+      "trip_date": "2025-11-03 00:00:00",
+      "valid_rows": 114871,
+      "fee_positive_rows": 81907,
+      "trips_touching_crz": 80789,
+      "touching_crz_fee_positive": 78585
+    },
+    {
+      "trip_date": "2025-11-04 00:00:00",
+      "valid_rows": 118409,
+      "fee_positive_rows": 86414,
+      "trips_touching_crz": 85094,
+      "touching_crz_fee_positive": 83130
+    },
+    {
+      "trip_date": "2025-11-05 00:00:00",
+      "valid_rows": 128428,
+      "fee_positive_rows": 94740,
+      "trips_touching_crz": 93200,
+      "touching_crz_fee_positive": 91076
+    },
+    {
+      "trip_date": "2025-11-06 00:00:00",
+      "valid_rows": 138115,
+      "fee_positive_rows": 102140,
+      "trips_touching_crz": 100372,
+      "touching_crz_fee_positive": 98230
+    },
+    {
+      "trip_date": "2025-11-07 00:00:00",
+      "valid_rows": 129110,
+      "fee_positive_rows": 94190,
+      "trips_touching_crz": 92570,
+      "touching_crz_fee_positive": 90582
+    },
+    {
+      "trip_date": "2025-11-08 00:00:00",
+      "valid_rows": 129823,
+      "fee_positive_rows": 101155,
+      "trips_touching_crz": 98733,
+      "touching_crz_fee_positive": 97683
+    },
+    {
+      "trip_date": "2025-11-09 00:00:00",
+      "valid_rows": 118031,
+      "fee_positive_rows": 88398,
+      "trips_touching_crz": 85870,
+      "touching_crz_fee_positive": 85039
+    },
+    {
+      "trip_date": "2025-11-10 00:00:00",
+      "valid_rows": 114243,
+      "fee_positive_rows": 79738,
+      "trips_touching_crz": 78586,
+      "touching_crz_fee_positive": 76475
+    },
+    {
+      "trip_date": "2025-11-11 00:00:00",
+      "valid_rows": 114760,
+      "fee_positive_rows": 80384,
+      "trips_touching_crz": 77711,
+      "touching_crz_fee_positive": 76717
+    },
+    {
+      "trip_date": "2025-11-12 00:00:00",
+      "valid_rows": 126457,
+      "fee_positive_rows": 92217,
+      "trips_touching_crz": 90848,
+      "touching_crz_fee_positive": 88738
+    },
+    {
+      "trip_date": "2025-11-13 00:00:00",
+      "valid_rows": 136212,
+      "fee_positive_rows": 100682,
+      "trips_touching_crz": 98961,
+      "touching_crz_fee_positive": 96864
+    },
+    {
+      "trip_date": "2025-11-14 00:00:00",
+      "valid_rows": 132749,
+      "fee_positive_rows": 96619,
+      "trips_touching_crz": 94775,
+      "touching_crz_fee_positive": 92778
+    },
+    {
+      "trip_date": "2025-11-15 00:00:00",
+      "valid_rows": 134563,
+      "fee_positive_rows": 104232,
+      "trips_touching_crz": 101561,
+      "touching_crz_fee_positive": 100665
+    },
+    {
+      "trip_date": "2025-11-16 00:00:00",
+      "valid_rows": 123102,
+      "fee_positive_rows": 92543,
+      "trips_touching_crz": 90069,
+      "touching_crz_fee_positive": 89216
+    },
+    {
+      "trip_date": "2025-11-17 00:00:00",
+      "valid_rows": 120272,
+      "fee_positive_rows": 84131,
+      "trips_touching_crz": 82799,
+      "touching_crz_fee_positive": 80420
+    },
+    {
+      "trip_date": "2025-11-18 00:00:00",
+      "valid_rows": 132879,
+      "fee_positive_rows": 96745,
+      "trips_touching_crz": 95371,
+      "touching_crz_fee_positive": 92957
+    },
+    {
+      "trip_date": "2025-11-19 00:00:00",
+      "valid_rows": 141618,
+      "fee_positive_rows": 103754,
+      "trips_touching_crz": 101996,
+      "touching_crz_fee_positive": 99666
+    },
+    {
+      "trip_date": "2025-11-20 00:00:00",
+      "valid_rows": 148267,
+      "fee_positive_rows": 109126,
+      "trips_touching_crz": 107163,
+      "touching_crz_fee_positive": 104819
+    },
+    {
+      "trip_date": "2025-11-21 00:00:00",
+      "valid_rows": 141953,
+      "fee_positive_rows": 102787,
+      "trips_touching_crz": 100742,
+      "touching_crz_fee_positive": 98468
+    },
+    {
+      "trip_date": "2025-11-22 00:00:00",
+      "valid_rows": 141606,
+      "fee_positive_rows": 108985,
+      "trips_touching_crz": 105920,
+      "touching_crz_fee_positive": 104917
+    },
+    {
+      "trip_date": "2025-11-23 00:00:00",
+      "valid_rows": 115666,
+      "fee_positive_rows": 84812,
+      "trips_touching_crz": 82346,
+      "touching_crz_fee_positive": 81487
+    },
+    {
+      "trip_date": "2025-11-24 00:00:00",
+      "valid_rows": 104204,
+      "fee_positive_rows": 70812,
+      "trips_touching_crz": 69945,
+      "touching_crz_fee_positive": 67584
+    },
+    {
+      "trip_date": "2025-11-25 00:00:00",
+      "valid_rows": 124346,
+      "fee_positive_rows": 86892,
+      "trips_touching_crz": 85322,
+      "touching_crz_fee_positive": 83029
+    },
+    {
+      "trip_date": "2025-11-26 00:00:00",
+      "valid_rows": 106033,
+      "fee_positive_rows": 73542,
+      "trips_touching_crz": 72168,
+      "touching_crz_fee_positive": 69911
+    },
+    {
+      "trip_date": "2025-11-27 00:00:00",
+      "valid_rows": 76332,
+      "fee_positive_rows": 50697,
+      "trips_touching_crz": 49481,
+      "touching_crz_fee_positive": 48825
+    },
+    {
+      "trip_date": "2025-11-28 00:00:00",
+      "valid_rows": 84835,
+      "fee_positive_rows": 63144,
+      "trips_touching_crz": 61469,
+      "touching_crz_fee_positive": 60819
+    },
+    {
+      "trip_date": "2025-11-29 00:00:00",
+      "valid_rows": 94106,
+      "fee_positive_rows": 69929,
+      "trips_touching_crz": 68115,
+      "touching_crz_fee_positive": 67287
+    },
+    {
+      "trip_date": "2025-11-30 00:00:00",
+      "valid_rows": 98808,
+      "fee_positive_rows": 71729,
+      "trips_touching_crz": 69561,
+      "touching_crz_fee_positive": 68793
+    },
+    {
+      "trip_date": "2025-12-01 00:00:00",
+      "valid_rows": 120219,
+      "fee_positive_rows": 83107,
+      "trips_touching_crz": 82087,
+      "touching_crz_fee_positive": 79636
+    },
+    {
+      "trip_date": "2025-12-02 00:00:00",
+      "valid_rows": 141223,
+      "fee_positive_rows": 101952,
+      "trips_touching_crz": 100115,
+      "touching_crz_fee_positive": 97777
+    },
+    {
+      "trip_date": "2025-12-03 00:00:00",
+      "valid_rows": 144924,
+      "fee_positive_rows": 104320,
+      "trips_touching_crz": 102285,
+      "touching_crz_fee_positive": 99923
+    },
+    {
+      "trip_date": "2025-12-04 00:00:00",
+      "valid_rows": 164811,
+      "fee_positive_rows": 121453,
+      "trips_touching_crz": 119471,
+      "touching_crz_fee_positive": 116955
+    },
+    {
+      "trip_date": "2025-12-05 00:00:00",
+      "valid_rows": 164010,
+      "fee_positive_rows": 119947,
+      "trips_touching_crz": 117515,
+      "touching_crz_fee_positive": 115261
+    },
+    {
+      "trip_date": "2025-12-06 00:00:00",
+      "valid_rows": 162158,
+      "fee_positive_rows": 126018,
+      "trips_touching_crz": 122385,
+      "touching_crz_fee_positive": 121385
+    },
+    {
+      "trip_date": "2025-12-07 00:00:00",
+      "valid_rows": 135184,
+      "fee_positive_rows": 101491,
+      "trips_touching_crz": 98462,
+      "touching_crz_fee_positive": 97572
+    },
+    {
+      "trip_date": "2025-12-08 00:00:00",
+      "valid_rows": 137450,
+      "fee_positive_rows": 98297,
+      "trips_touching_crz": 96738,
+      "touching_crz_fee_positive": 94209
+    },
+    {
+      "trip_date": "2025-12-09 00:00:00",
+      "valid_rows": 153490,
+      "fee_positive_rows": 111651,
+      "trips_touching_crz": 109582,
+      "touching_crz_fee_positive": 107132
+    },
+    {
+      "trip_date": "2025-12-10 00:00:00",
+      "valid_rows": 159519,
+      "fee_positive_rows": 116601,
+      "trips_touching_crz": 114360,
+      "touching_crz_fee_positive": 111903
+    },
+    {
+      "trip_date": "2025-12-11 00:00:00",
+      "valid_rows": 174978,
+      "fee_positive_rows": 128276,
+      "trips_touching_crz": 125658,
+      "touching_crz_fee_positive": 123121
+    },
+    {
+      "trip_date": "2025-12-12 00:00:00",
+      "valid_rows": 175744,
+      "fee_positive_rows": 128251,
+      "trips_touching_crz": 125609,
+      "touching_crz_fee_positive": 123302
+    },
+    {
+      "trip_date": "2025-12-13 00:00:00",
+      "valid_rows": 174015,
+      "fee_positive_rows": 133021,
+      "trips_touching_crz": 129092,
+      "touching_crz_fee_positive": 128082
+    },
+    {
+      "trip_date": "2025-12-14 00:00:00",
+      "valid_rows": 153736,
+      "fee_positive_rows": 113255,
+      "trips_touching_crz": 110051,
+      "touching_crz_fee_positive": 109235
+    },
+    {
+      "trip_date": "2025-12-15 00:00:00",
+      "valid_rows": 144850,
+      "fee_positive_rows": 101178,
+      "trips_touching_crz": 98987,
+      "touching_crz_fee_positive": 96713
+    },
+    {
+      "trip_date": "2025-12-16 00:00:00",
+      "valid_rows": 153109,
+      "fee_positive_rows": 109596,
+      "trips_touching_crz": 107345,
+      "touching_crz_fee_positive": 104962
+    },
+    {
+      "trip_date": "2025-12-17 00:00:00",
+      "valid_rows": 154191,
+      "fee_positive_rows": 110185,
+      "trips_touching_crz": 107932,
+      "touching_crz_fee_positive": 105541
+    },
+    {
+      "trip_date": "2025-12-18 00:00:00",
+      "valid_rows": 160315,
+      "fee_positive_rows": 115206,
+      "trips_touching_crz": 112727,
+      "touching_crz_fee_positive": 110417
+    },
+    {
+      "trip_date": "2025-12-19 00:00:00",
+      "valid_rows": 165784,
+      "fee_positive_rows": 119355,
+      "trips_touching_crz": 116571,
+      "touching_crz_fee_positive": 114381
+    },
+    {
+      "trip_date": "2025-12-20 00:00:00",
+      "valid_rows": 150802,
+      "fee_positive_rows": 113939,
+      "trips_touching_crz": 110581,
+      "touching_crz_fee_positive": 109618
+    },
+    {
+      "trip_date": "2025-12-21 00:00:00",
+      "valid_rows": 119044,
+      "fee_positive_rows": 87348,
+      "trips_touching_crz": 84695,
+      "touching_crz_fee_positive": 83906
+    },
+    {
+      "trip_date": "2025-12-22 00:00:00",
+      "valid_rows": 109331,
+      "fee_positive_rows": 75495,
+      "trips_touching_crz": 74145,
+      "touching_crz_fee_positive": 71937
+    },
+    {
+      "trip_date": "2025-12-23 00:00:00",
+      "valid_rows": 107820,
+      "fee_positive_rows": 73394,
+      "trips_touching_crz": 72025,
+      "touching_crz_fee_positive": 69751
+    },
+    {
+      "trip_date": "2025-12-24 00:00:00",
+      "valid_rows": 96406,
+      "fee_positive_rows": 63641,
+      "trips_touching_crz": 61424,
+      "touching_crz_fee_positive": 60468
+    },
+    {
+      "trip_date": "2025-12-25 00:00:00",
+      "valid_rows": 65011,
+      "fee_positive_rows": 42908,
+      "trips_touching_crz": 41566,
+      "touching_crz_fee_positive": 41160
+    },
+    {
+      "trip_date": "2025-12-26 00:00:00",
+      "valid_rows": 80369,
+      "fee_positive_rows": 57910,
+      "trips_touching_crz": 56680,
+      "touching_crz_fee_positive": 55559
+    },
+    {
+      "trip_date": "2025-12-27 00:00:00",
+      "valid_rows": 81884,
+      "fee_positive_rows": 61020,
+      "trips_touching_crz": 59187,
+      "touching_crz_fee_positive": 58729
+    },
+    {
+      "trip_date": "2025-12-28 00:00:00",
+      "valid_rows": 86555,
+      "fee_positive_rows": 63198,
+      "trips_touching_crz": 61436,
+      "touching_crz_fee_positive": 60787
+    },
+    {
+      "trip_date": "2025-12-29 00:00:00",
+      "valid_rows": 92719,
+      "fee_positive_rows": 65622,
+      "trips_touching_crz": 64813,
+      "touching_crz_fee_positive": 63071
+    },
+    {
+      "trip_date": "2025-12-30 00:00:00",
+      "valid_rows": 101377,
+      "fee_positive_rows": 72039,
+      "trips_touching_crz": 70738,
+      "touching_crz_fee_positive": 69025
+    },
+    {
+      "trip_date": "2025-12-31 00:00:00",
+      "valid_rows": 107098,
+      "fee_positive_rows": 71598,
+      "trips_touching_crz": 69374,
+      "touching_crz_fee_positive": 68173
+    }
+  ],
+  "contract_issues": [],
+  "zone_crosswalk_source": "MTA Central Business District Taxi Zones dataset (data.ny.gov dataset yfdc-w5jh), 38 taxi-zone IDs",
+  "support_data": {
+    "weather": {
+      "path": "data\\weather_daily.csv",
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2024-01-01&end_date=2025-12-31&daily=temperature_2m_mean,precipitation_sum,snowfall_sum&timezone=America%2FNew_York",
+      "sha256": "90b11d220d458287a938ed7f14b48b35d34d47c1fd64fd4f42540814a868d1ed",
+      "bytes": 18244
+    },
+    "taxi_zones": {
+      "path": "data\\taxi_zones.geojson",
+      "source_url": "https://data.cityofnewyork.us/resource/8meu-9t5y.geojson?$limit=500",
+      "sha256": "8e7c20c6abc39723aa6d69fc6ece21d446edb5c5886a11e67263fb50bd970ad1",
+      "bytes": 3886051
+    }
+  },
+  "synthetic": false
+}

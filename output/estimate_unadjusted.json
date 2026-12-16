@@ -1,0 +1,25 @@
+{
+  "estimate_log_points": -0.24302160188460645,
+  "percent_change": -21.57454277881987,
+  "ci95_log_points": [
+    -0.40849296222616593,
+    -0.07755024154304699
+  ],
+  "ci95_percent": [
+    -33.53488498604883,
+    -7.461946931707845
+  ],
+  "p_value": 0.00399538542952932,
+  "level_change_trips_zone_day": 79.00282056161294,
+  "n_zone_days": 46900,
+  "n_zones": 67,
+  "pre_period": [
+    "2024-01-01",
+    "2024-12-31"
+  ],
+  "post_period": [
+    "2025-02-01",
+    "2025-12-31"
+  ],
+  "weather_holiday_controls": false
+}

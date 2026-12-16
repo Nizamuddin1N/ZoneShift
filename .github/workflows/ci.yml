@@ -1,0 +1,19 @@
+name: ZoneShift
+on: [push, pull_request]
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m venv .tools
+      - run: .tools/bin/python -m pip install -r requirements-tools.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m zoneshift.cli demo
+      - run: .tools/bin/dbt build --project-dir dbt_project --profiles-dir dbt_project
+        env:
+          ZONE_DB: tmp/synthetic/data/zoneshift.duckdb
+      - run: .tools/bin/python -c "from orchestration import defs; from dagster import Definitions; Definitions.validate_loadable(defs)"

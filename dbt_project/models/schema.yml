@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: dim_zone
+    columns:
+      - name: zone_id
+        data_tests: [unique, not_null]
+  - name: dim_date
+    columns:
+      - name: trip_date
+        data_tests: [unique, not_null]
+  - name: fct_zone_hour
+    columns:
+      - name: zone_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_zone')
+                field: zone_id

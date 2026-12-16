@@ -1,0 +1,10 @@
+zoneshift:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('ZONE_DB', 'data/zoneshift.duckdb') }}"
+      threads: 1
+      settings:
+        threads: 4
+        memory_limit: 3GB

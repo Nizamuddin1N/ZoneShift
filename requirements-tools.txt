@@ -1,0 +1,4 @@
+dbt-duckdb==1.12.0
+dbt-core==1.12.8
+dagster==1.13.34
+duckdb==1.5.6
