@@ -1,12 +1,14 @@
 # ZoneShift
 
-**From NYC taxi records to a defensible estimate of what congestion pricing changed.**
+**Did congestion pricing change demand for yellow taxis in Manhattan?**
+
+[Explore the Streamlit dashboard](https://zoneshift-nyc.streamlit.app/) | [Compare estimates on Tableau Public](https://public.tableau.com/app/profile/nizamuddin.nizamuddin/viz/ZoneShift-NYCYellowTaxiPickupsandCongestionPricing/Comparisongroups)
 
 ZoneShift is a local-first analytics project for NYC yellow taxi trips. It ingests public TLC Parquet files, validates their schema, builds a DuckDB warehouse, estimates changes in trip demand with a difference-in-differences (DiD) design, and publishes a Streamlit dashboard and a Markdown brief.
 
 **The direction changes with the comparison group.** The adjusted relative pickup estimate is -21.8% using other Manhattan zones, +11.1% near the boundary and -43.5% farther north. Trends already differed in 2024. This study cannot isolate the effect of pricing.
 
-[Brief](output/pdf/ZoneShift_monthly_brief.pdf) | [Dashboard](app/dashboard.py) | [Methods](docs/method.md) | [Demo](output/ZoneShift_demo.mp4) | [Dashboard walkthrough](output/ZoneShift_dashboard.mp4)
+[Brief](output/pdf/ZoneShift_monthly_brief.pdf) | [Dashboard source](app/dashboard.py) | [Methods](docs/method.md) | [Demo](output/ZoneShift_demo.mp4) | [Dashboard walkthrough](output/ZoneShift_dashboard.mp4)
 
 ## Run locally
 
@@ -33,7 +35,7 @@ The synthetic command `python -m zoneshift.cli demo` writes under `tmp/synthetic
 
 The dbt project builds nine models over the cleaned DuckDB table. Six checks cover dimension keys, zone references, ranges and reconciliation. The CI workflow uses a synthetic slice. To load the Dagster definitions, set `$env:ZONE_PYTHON = (Get-Command python).Source` in the activated analysis environment and launch `.tools\Scripts\dagster.exe dev -f orchestration.py` after installing dagster-webserver in the tools environment. The schedule is opt-in. It rebuilds the fixed 2024-2025 study on the 15th at 06:00 New York time. It does not extend the research window. Existing cached downloads are checksum-checked against the pinned manifest.
 
-The Tableau package contains three bar-chart sheets and a companion map image. Its archive and XML were checked locally. Desktop rendering and publication are pending.
+The Tableau Public view compares three adjusted estimates and their 95% confidence intervals from [the robustness results](output/robustness_results.csv). The separate downloadable Tableau package contains three bar-chart sheets and a companion map image. Its archive and XML were checked locally. Rendering in Tableau Desktop remains unverified.
 
 ## Research design
 
